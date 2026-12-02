@@ -1,0 +1,9 @@
+{
+"meta": {"id": "ps-pf108-1", "name": "Pierius of Alexandria", "year": "280", "source": "Wikisource: Ante-Nicene Fathers/Volume VI/Anatolius and Minor Writers/Pierus of Alexandria/A Fragment of a Work of Pierius on the First Epistle of Paul to the Corinthians (Nicene and Post-Nicene Fathers / Ante-Nicene Fathers, ed. Philip Schaff et al.)", "license": "Public domain", "note": "One chapter for each page of the text on Wikisource, one verse for each paragraph. This is \"A Fragment of a Work of Pierius on the First Epistle of Paul to the Corinthians\" from The Writings of Pierus of Alexandria.", "kind": "apoc", "group": "pseud", "books": "pf108-1", "verses": "0"},
+"books": {
+"pf108-1": {"1": {"1": "————————————", "2": "Origen, Dionysius, Pierius, Eusebius of Cæsareia, Didymus, and Apollinaris, have interpreted this epistle most copiously; of whom Pierius, when he was expounding and unfolding the meaning of the apostle, and purposed to explain the words, For I would that all men were even as I myself, added this remark: In saying this, Paul, without disguise, preaches celibacy."}}
+},
+"titles": {
+"pf108-1": {}
+}
+}
