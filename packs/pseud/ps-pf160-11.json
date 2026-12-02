@@ -1,0 +1,9 @@
+{
+"meta": {"id": "ps-pf160-11", "name": "Jerome", "year": "400", "source": "Wikisource: Nicene and Post-Nicene Fathers: Series II/Volume VI/Treatises/Against the Pelagians/Prologue (Nicene and Post-Nicene Fathers / Ante-Nicene Fathers, ed. Philip Schaff et al.)", "license": "Public domain", "note": "One chapter for each page of the text on Wikisource, one verse for each paragraph. This is \"Treatises, Against the Pelagians, Prologue\" from The Principal Works of St. Jerome.", "kind": "apoc", "group": "pseud", "books": "pf160-11", "verses": "0"},
+"books": {
+"pf160-11": {"1": {}, "2": {}}
+},
+"titles": {
+"pf160-11": {}
+}
+}
