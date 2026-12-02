@@ -1,0 +1,9 @@
+{
+"meta": {"id": "ps-pf170-22", "name": "John Cassian", "year": "426", "source": "Wikisource: Nicene and Post-Nicene Fathers: Series II/Volume XI/John Cassian/Conferences of John Cassian, Part III/Conference XXII (Nicene and Post-Nicene Fathers / Ante-Nicene Fathers, ed. Philip Schaff et al.)", "license": "Public domain", "note": "One chapter for each page of the text on Wikisource, one verse for each paragraph. This is \"Conference XXII\" from The Conferences of John Cassian.", "kind": "apoc", "group": "pseud", "books": "pf170-22", "verses": "0"},
+"books": {
+"pf170-22": {"1": {"1": "XXII. The Second Conference of Abbot Theonas.", "2": "On Nocturnal Illusions.", "3": "This Conference is omitted."}}
+},
+"titles": {
+"pf170-22": {}
+}
+}

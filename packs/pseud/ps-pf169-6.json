@@ -1,0 +1,9 @@
+{
+"meta": {"id": "ps-pf169-6", "name": "John Cassian", "year": "425", "source": "Wikisource: Nicene and Post-Nicene Fathers: Series II/Volume XI/John Cassian/The Twelve Books/Book VI (Nicene and Post-Nicene Fathers / Ante-Nicene Fathers, ed. Philip Schaff et al.)", "license": "Public domain", "note": "One chapter for each page of the text on Wikisource, one verse for each paragraph. This is \"The Twelve Books, Book VI\" from The Works of John Cassian.", "kind": "apoc", "group": "pseud", "books": "pf169-6", "verses": "0"},
+"books": {
+"pf169-6": {"1": {"1": "Book VI.", "2": "On the Spirit of Fornication.", "3": "We have thought best to omit altogether the translation of this book."}}
+},
+"titles": {
+"pf169-6": {}
+}
+}

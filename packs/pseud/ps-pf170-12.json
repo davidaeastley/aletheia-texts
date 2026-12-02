@@ -1,0 +1,9 @@
+{
+"meta": {"id": "ps-pf170-12", "name": "John Cassian", "year": "426", "source": "Wikisource: Nicene and Post-Nicene Fathers: Series II/Volume XI/John Cassian/Conferences of John Cassian, Part II/Conference XII (Nicene and Post-Nicene Fathers / Ante-Nicene Fathers, ed. Philip Schaff et al.)", "license": "Public domain", "note": "One chapter for each page of the text on Wikisource, one verse for each paragraph. This is \"Conference XII\" from The Conferences of John Cassian.", "kind": "apoc", "group": "pseud", "books": "pf170-12", "verses": "0"},
+"books": {
+"pf170-12": {"1": {"1": "XII. The Second Conference of Abbot Chæremon.", "2": "On Chastity.", "3": "Not translated."}}
+},
+"titles": {
+"pf170-12": {}
+}
+}
