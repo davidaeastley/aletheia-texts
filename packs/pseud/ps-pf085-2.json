@@ -1,0 +1,9 @@
+{
+"meta": {"id": "ps-pf085-2", "name": "Origen", "year": "240", "source": "Wikisource: Ante-Nicene Fathers/Volume IV/Origen/A Letter from Origen to Gregory/A Letter from Origen to Gregory (Nicene and Post-Nicene Fathers / Ante-Nicene Fathers, ed. Philip Schaff et al.)", "license": "Public domain", "note": "One chapter for each page of the text on Wikisource, one verse for each paragraph. This is \"A Letter from Origen to Gregory, A Letter from Origen to Gregory\" from Origen's Letters.", "kind": "apoc", "group": "pseud", "books": "pf085-2", "verses": "0"},
+"books": {
+"pf085-2": {"1": {}, "2": {}, "3": {}}
+},
+"titles": {
+"pf085-2": {}
+}
+}

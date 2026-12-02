@@ -1,0 +1,9 @@
+{
+"meta": {"id": "ps-pf104-4", "name": "Julius Africanus", "year": "220", "source": "Wikisource: Ante-Nicene Fathers/Volume VI/Julius Africanus/The Passion of St. Symphorosa and Her Seven Sons (Nicene and Post-Nicene Fathers / Ante-Nicene Fathers, ed. Philip Schaff et al.)", "license": "Public domain", "note": "One chapter for each page of the text on Wikisource, one verse for each paragraph. This is \"The Passion of St. Symphorosa and Her Seven Sons\" from The Writings of Julius Africanus.", "kind": "apoc", "group": "pseud", "books": "pf104-4", "verses": "0"},
+"books": {
+"pf104-4": {"1": {}, "2": {}, "3": {}, "4": {}}
+},
+"titles": {
+"pf104-4": {}
+}
+}
