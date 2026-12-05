@@ -1,0 +1,23 @@
+Confirm the date of the Gardner and Little hymnal (Bellows Falls, Vermont)|My sources give only the 1840s; it was the first LDS hymnal with music.
+Check the Swedish dates|The Church guide says 1860; HymnWiki lists Swedish books from 1881 and 1889.
+Resolve The Saints' Hymnal (1940)|Hymnary lists it under an RLDS heading; SingPraises has a Bickertonite Saints' Hymnal (1919, 1937 edition). May be two different books.
+Date Strang's Sacred Hymns (Voree)|Listed as a first edition with 120 songs; no year in my results.
+Unofficial English children's songbooks|Not researched yet.
+Non-English children's songbooks and Primary books|The Church's non-English guide excludes them.
+Finish the remaining SingPraises languages|Searched about 130 of SingPraises' 174 languages. Not yet searched: Afar, Bad, Berber, Zande, Fang, Fulani, Gusii, Hiri Motu, Kamba, Mende, Mossi, Mundurukú, Ndebele, Ndonga, Pangasinan variants, Sango, Tsonga, Venda and a few others whose URL codes I could not guess. Bikolano, Maltese and Tuvaluan pages list no titles. Berber's page failed to load.
+Non-English 'Status' is unlabeled|The guide says many first editions were missionary- or member-compiled and not officially published, but does not mark each one.
+Other movements not yet covered|Church of Christ (Whitmerite), FLDS and other small branches; also undated RLDS items (Zion's Harp, The Saints' Harmony, Gospel Tent and Mission Hymns).
+Was the 1950 Hymns a separate edition?|Counted as its own row here; sources call it a revision.
+How long was the Manchester Hymnal official?|Wikipedia says 87 years; SingPraises says 1927 officially replaced it. Check CHL and Flake and Draper.
+Origin of Songs of Zion (1908)|Shown as a mission hymnal; confirm which mission and who compiled it.
+Later printings of the 1985 Hymns|Wikipedia lists a 1998 second edition and a 2002 revision; not verified.
+Other-movement rows still group later editions in Notes|E.g. Temple Lot Zion's Hymnal (1983, 1989, 2013), La Voz de Sion (2015) and the RLDS supplements (1974, 1976). Split them if you want one row per edition there too.
+Left out of the new SingPraises rows|Yearly youth music albums (2016–2026), the 'Youth Music Singles' series, accompaniment editions, magazine song series and manuals. Add them if you want full coverage.
+Unclear SingPraises items|Walk in His Ways' parts A and B (Greek 1981 and 1984; Hungarian 1991 and 1996; Romanian 1987; Vietnamese 1981) and Finnish 'Kutso palvella' (1967) were not described, so they are not in the sheet.
+Previews of the 2027 hymnbook|SingPraises lists preview editions of Hymns—For Home and Church in French (2024), German (2025), Indonesian (2026) and Vietnamese (2026). Not added as rows yet.
+Finnish 'Lauluja' 1985 from HymnWiki|SingPraises dates Lauluja to 1948, 1965 and 1993. Row kept but flagged.
+Languages with no hymnbook or songbook found|Belarusian, Bengali, Bikolano, Burmese (manual only), Dhivehi, Hindi, Hausa, Kannada, Kaqchikel, Kinyarwanda, Lugandan, Malayalam, Maltese, Mauritian Creole, Nepali, Papiamento, Pashto, Pampango, Punjabi, Rundi, Somali, Sranan, Tuvaluan and others had only manuals, unclear titles or empty pages.
+Untyped SingPraises titles left out|Titles with no stated type were left out when they looked like youth albums or manuals, e.g. Croatian and Slovenian 2021 to 2026 titles, Chuukese 1985 to 1995 titles, Pohnpeian 1984 to 2001 titles, Marshallese 1981 to 2023 titles, Serbian 2024 to 2025 and Urdu 2022 to 2025. Some may be hymn or song collections.
+Tentative categories in Other languages|Rows marked 'type not stated' were classed from title wording or placed in 'auxiliary / other'. Combined 'hymns and children's songs' books are filed as hymnbooks.
+Other Restoration rows in the language tab|Bemba, Efik, Ilokano, Odia, Tamil and Telugu RLDS or Community of Christ hymnals were found on SingPraises and filed under 'Other LDS movement' in Other languages. Move them to the English tab if you prefer one place for movements.
+Malagasy 2027 hymnbook|SingPraises lists a 2027 Malagasy hymnbook alongside the English 2027 book; confirm the date against Church announcements.

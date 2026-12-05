@@ -1,0 +1,50 @@
+English hymnbook|1835|A Collection of Sacred Hymns, for the Church of the Latter Day Saints|English|Official|Compiled by Emma Smith; Kirtland, Ohio. 90 hymn texts, no music. W. W. Phelps revised many texts.|CHL Hymns Guide; Ensign 1985; Wikipedia
+English hymnbook|1840|A Collection of Sacred Hymns for the Church of Jesus Christ of Latter-day Saints in Europe (Manchester Hymnal)|English|Sanctioned (Europe)|Published March 1840 by Brigham Young, Parley P. Pratt and John Taylor. Words only. Basis for later Utah hymnals; Wikipedia says it served as the official hymnbook for 87 years. Replaced by the 1927 hymnal.|Ensign 1985; SingPraises; Wikipedia
+English hymnbook|1841|A Collection of Sacred Hymns, for the Church of Jesus Christ of Latter Day Saints (Nauvoo Hymnal)|English|Official|Selected by Emma Smith; 304 hymns. Largely ignored by Saints who went to Utah in favor of the Manchester book; favored in the RLDS tradition.|CHL Hymns Guide; Wikipedia
+English hymnbook|1840s|Hymnal published at Bellows Falls, Vermont (Gardner and Little)|English|Unofficial|First LDS hymnal with music: tunes for 18 of the 90 hymns in the 1835 book. Exact date not yet confirmed.|Wikipedia
+English hymnbook|1857|Latter Day Saints' Psalmody (John Tullidge)|English|Unofficial|Second LDS hymnbook with music. Not the same book as the 1889 Psalmody.|Wikipedia
+English hymnbook|1889|Latter-day Saints' Psalmody|English|Official|Salt Lake City; published under John Taylor. First large collection with musical settings; many choir hymns by LDS composers.|Ensign 1985; Church history topic
+English hymnbook|1908|Songs of Zion|English|Sanctioned (mission)|Missionary hymnal for the mission field; updated 1909. Folded into the 1927 hymnal.|CHL Hymns Guide; Ensign 1985
+English hymnbook|1927|Latter-day Saint Hymns|English|Official|General Music Committee (organized 1920) combined the best of the Manchester hymnal, the Psalmody and Songs of Zion. The 'green hymnbook'; used with Deseret Sunday School Songs until 1948.|Ensign 1985; CHL Hymns Guide
+English hymnbook|1948|Hymns: The Church of Jesus Christ of Latter-day Saints|English|Official|Merged the 1927 hymnbook and Deseret Sunday School Songs; also replaced separate Relief Society and MIA songbooks.|Ensign 1985; SingPraises
+English hymnbook|1950|Hymns (revised edition)|English|Official|Replaced some 1948 hymns with hymns from earlier LDS hymnbooks. Counting it as a separate edition is a judgment call.|Ensign 1985; SingPraises
+English hymnbook|1985|Hymns of The Church of Jesus Christ of Latter-day Saints|English|Official|341 hymns (92 new, 44 of them new LDS compositions; 26 also in the 1835 book). Published on the 150th anniversary of Emma Smith's book. Translated into 38 languages by 2018.|Ensign 1985; Liahona 2005; CHL Hymns Guide
+English hymnbook|2027|Hymns—For Home and Church|English (plus Spanish, Portuguese, French)|Forthcoming|About 375 hymns and children's songs in one book. Batches released since May 2024; 82 new hymns and songs as of July 23, 2026. Full book expected mid-2027; up to 50 languages by 2030.|Church News 2026; KSL; BYU Universe
+English children's songbook|1880|Children's Primary Hymn Book / Hymns and Songs for the Primary Associations of the Children of Zion (Eliza R. Snow)|English|Official (Primary)|A separate Children's Primary Tune Book appeared the same year.|CHL Hymns Guide; SingPraises
+English children's songbook|1905|The Primary Song Book|English|Official (Primary)|93 songs; first collection prepared by a Primary General Board. The 'blue book'.|Church songbook history PDF; CHL
+English children's songbook|1930s|Primary Music (1932); The Happy Hearts (1938); A Selection from the Primary Song Book (1939)|English|Official (Primary)|Minor Primary collections listed by SingPraises.|SingPraises
+English children's songbook|1940|Little Stories in Song|English|Official (Primary)|Listed among the major children's editions.|Church songbook history PDF
+English children's songbook|1940s|Primary Songs Selected for Missions (1941); Latter-day Saint Songs for Little People (1945)|English|Official (Primary)|Minor collections.|SingPraises
+English children's songbook|1951|The Children Sing|English|Official (Primary)|Replaced the Primary Song Book.|Primary timeline; SingPraises
+English children's songbook|1969|Sing with Me: Songs for Children|English|Official (Primary)|217 songs; replaced by the 1989 songbook.|Church songbook history PDF
+English children's songbook|1977|Activity Songs and Verses|English|Official (Primary)|26 songs and 39 poems; never bound together with other supplements.|Church songbook history PDF
+English children's songbook|1978|More Songs for Children|English|Official (Primary)|34 songs.|Church songbook history PDF
+English children's songbook|1982|Supplement to More Songs for Children|English|Official (Primary)|10 songs, including class songs.|Church songbook history PDF
+English children's songbook|1989|Children's Songbook of The Church of Jesus Christ of Latter-day Saints|English|Official (Primary)|268 songs. Project began 1984 under Primary General President Dwan Jacobsen Young. First songbook translated by Church headquarters (110 songs).|Wikipedia; CHL Primary guide; Church songbook history PDF
+English children's songbook|2027|Folded into Hymns—For Home and Church|English|Forthcoming|The new global book consolidates the revised hymnbook and the children's songbook.|Church Newsroom
+English auxiliary / other|1867|Deseret Sunday School songbooks|English|Auxiliary (Sunday School)|First in the Deseret Sunday School series.|SingPraises timeline
+English auxiliary / other|1884|Deseret Sunday School Union Music Book|English|Auxiliary (Sunday School)|HymnWiki also lists an 1888 edition.|SingPraises; HymnWiki
+English auxiliary / other|1887|The Improvement Association Song Book|English|Auxiliary (Improvement Associations)||HymnWiki
+English auxiliary / other|1892|Deseret Sunday School Song Book|English|Auxiliary (Sunday School)||SingPraises
+English auxiliary / other|1896|Children's Sunday School Hymn Book|English|Auxiliary (Sunday School)||SingPraises
+English auxiliary / other|1899|Missionary Song Book|English|Sanctioned (mission)||SingPraises
+English auxiliary / other|1909|Deseret Sunday School Songs|English|Auxiliary (Sunday School)|Patterned after Songs of Zion; for Sunday School, Primary, religion classes and home socials. Became the most popular hymnbook in the Church. Replaced by 1948 Hymns.|Church songbook history PDF; Ensign 1985
+English auxiliary / other|1913|Temple Anthems, Volume 1 (Volume 2 followed in 1918)|English|Church-affiliated||SingPraises
+English auxiliary / other|1919|Relief Society Song Book|English|Auxiliary (Relief Society)|Replaced by Relief Society Songs in 1940.|SingPraises overview
+English auxiliary / other|1940|Relief Society Songs|English|Auxiliary (Relief Society)|Replaced the 1919 Relief Society Song Book.|SingPraises overview
+English auxiliary / other|1949|Recreational Songs|English|Auxiliary (MIA)||HymnWiki; SingPraises
+English auxiliary / other|1960s|MIA Music Supplements (yearly)|English|Auxiliary (MIA)|Annual supplements, e.g. 1960–61, 1961–62, 1967–68, 1968–69.|SingPraises
+English auxiliary / other|1970s|Youth songbooks (e.g. Apple Seeds, 1976; A Song of the Heart, 1978)|English|Church-affiliated|SingPraises lists several youth songbooks from the 1970s.|SingPraises
+Other LDS movement|1855|Hymns and Spiritual Songs, Original and Selected for the Use of the Church of Jesus Christ, of Latter Day Saints|Bickertonite (Church of Jesus Christ, Monongahela, Pennsylvania)|Historical (SingPraises: unofficial)|390 songs; William Bickerton, Thomas Bickerton, Thomas Stranger; Pittsburgh.|SingPraises
+Other LDS movement|1870|The Saints' Harp|RLDS / Community of Christ|Listed by Hymnary||Hymnary.org
+Other LDS movement|1903|Zion's Praises (1st ed.)|RLDS / Community of Christ|Listed by Hymnary||Hymnary.org
+Other LDS movement|1919|The Saints' Hymnal|Bickertonite|Official to that body|375 songs in the 1937 edition (last known). Hymnary also lists a Saints' Hymnal of 1940 under an RLDS heading; unresolved.|SingPraises; Hymnary.org
+Other LDS movement|1923|Songs of Praise: New Songs to Old Tunes (William H. Deam)|RLDS / Community of Christ|Listed by SingPraises|Only known edition.|SingPraises
+Other LDS movement|1930|Hymns of the Restoration|RLDS / Community of Christ|Official to that body|179 songs; first edition.|SingPraises
+Other LDS movement|1956|The Hymnal|RLDS / Community of Christ|Official to that body|583 numbered hymns; Herald Publishing House. Supplements 1974 and 1976. A Children's Hymnal followed in 1957. Separate 1956 General Conference and Reunion Hymnal has 199 songs.|HymnWiki; Hymnary.org; SingPraises
+Other LDS movement|1961|Song of the Restoration|RLDS / Community of Christ|Listed by SingPraises|Only known edition.|SingPraises
+Other LDS movement|1975|Zion's Hymnal|Church of Christ (Temple Lot)|Official to that body|Later editions 1983, 1989, 2013.|SingPraises
+Other LDS movement|1980|Songs We Love to Sing (circa 1980)|Strangite (Voree, Wisconsin)|Official to that body|Listed as the current edition.|SingPraises
+Other LDS movement|1981|Hymns of the Saints|RLDS / Community of Christ|Official to that body|501 hymns and responses, more than a third new. Official English hymnal until 2013.|Dialogue (Karen Lynn); Wikipedia
+Other LDS movement|2013|Community of Christ Sings|RLDS / Community of Christ|Official to that body|664 hymns; launched October 2013. Third RLDS hymnbook since 1956. Core repertoire of more than 100 songs in English, French and Spanish.|Wikipedia; Patheos; Wheat and Tares
+Other LDS movement|n.d.|Sacred Hymns (James Strang), Voree, Wisconsin|Strangite (Voree, Wisconsin)|Official to that body|First edition, 120 songs. Date not confirmed in my sources.|SingPraises
