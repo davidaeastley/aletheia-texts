@@ -13,6 +13,8 @@ const COORDS_RAW = fs.readFileSync(path.join(SRC, 'coords.txt'), 'utf8').split('
 const DIMENSIONS_RAW = fs.readFileSync(path.join(SRC, 'dimensions.txt'), 'utf8').split('\n').map(l => l.trim()).filter(Boolean);
 const ELEVATIONS_RAW = fs.readFileSync(path.join(SRC, 'elevations.txt'), 'utf8').split('\n').map(l => l.trim()).filter(Boolean);
 const HEIGHTS_RAW = fs.readFileSync(path.join(SRC, 'heights.txt'), 'utf8').split('\n').map(l => l.trim()).filter(Boolean);
+const EXTRA_RAW = fs.readFileSync(path.join(SRC, 'extra-facts.txt'), 'utf8').split('\n').map(l => l.trim()).filter(Boolean);
+const UNDEDICATED_RAW = fs.readFileSync(path.join(SRC, 'undedicated.txt'), 'utf8').split('\n').map(l => l.trim()).filter(Boolean);
 
 // churchofjesuschristtemples.org has since renamed these two (the original Provo Utah Temple became
 // "Provo Utah Rock Canyon Temple" once a second Provo temple was built nearby; "Gila Valley" dropped "The")
@@ -49,6 +51,14 @@ HEIGHTS_RAW.forEach(line => {
   const [name, feet] = line.split('|');
   heights.set(fold(name), parseFloat(feet));
 });
+// Announcement/groundbreaking/public-open-house dates, exterior finish, architectural features and
+// rededication (for renovated temples): churchofjesuschristtemples.org, each temple's own page
+// (facts only, not its prose) -- see temples-source/extract-extra-facts.js
+const extra = new Map();
+EXTRA_RAW.forEach(line => {
+  const [name, announced, groundbreaking, groundbrokenBy, openHouseStart, openHouseEnd, openHouseDays, exteriorFinish, architecturalFeatures, rededicated, rededicatedBy] = line.split('|');
+  extra.set(fold(name), { announced, groundbreaking, groundbrokenBy, openHouseStart, openHouseEnd, openHouseDays, exteriorFinish, architecturalFeatures, rededicated, rededicatedBy });
+});
 
 function slugify(name) {
   return name.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
@@ -76,6 +86,18 @@ function longDate(iso) {
 // never copied from any site's prose. See the plan's "Data acquisition" section.
 function history(t) {
   const parts = [];
+  if (t.status === 'announced' || t.status === 'under-construction') {
+    parts.push(t.announced
+      ? 'The ' + t.name + ' was announced on ' + longDate(t.announced) + (t.announcedBy ? ' by ' + t.announcedBy : '') + '.'
+      : 'The ' + t.name + ' has been announced.');
+    if (t.groundbreaking) parts.push('Its groundbreaking took place on ' + longDate(t.groundbreaking) + (t.groundbrokenBy ? ', by ' + t.groundbrokenBy : '') + '.');
+    const stats = [];
+    if (t.siteAcres) stats.push('sits on a ' + t.siteAcres + '-acre site');
+    if (t.floorAreaSqFt) stats.push('is planned to have ' + t.floorAreaSqFt.toLocaleString('en-US') + ' square feet of floor space');
+    if (stats.length) parts.push('It ' + stats.join(' and ') + '.');
+    parts.push(t.status === 'under-construction' ? 'It is currently under construction.' : 'It has not yet broken ground.');
+    return parts.join(' ');
+  }
   const ord = t.number + (t.number % 10 === 1 && t.number % 100 !== 11 ? 'st' : t.number % 10 === 2 && t.number % 100 !== 12 ? 'nd' : t.number % 10 === 3 && t.number % 100 !== 13 ? 'rd' : 'th');
   let s1 = 'The ' + t.name + ' is the ' + ord + ' temple of The Church of Jesus Christ of Latter-day Saints';
   if (t.dedicated) s1 += ', dedicated on ' + longDate(t.dedicated) + (t.dedicatedBy ? ' by ' + t.dedicatedBy : '') + '.';
@@ -90,6 +112,12 @@ function history(t) {
   return parts.join(' ');
 }
 
+function loadRendering(slug) {
+  const p = path.join(SRC, 'renderings', slug + '.jpg');
+  if (!fs.existsSync(p)) return null;
+  return 'data:image/jpeg;base64,' + fs.readFileSync(p).toString('base64');
+}
+
 const unmatched = [], unmatchedDim = [], unmatchedElev = [];
 const temples = DEDICATED.map((line, i) => {
   const [name, address, dedicated, dedicatedBy, floorArea, siteAcres, flag] = line.split('|');
@@ -98,6 +126,7 @@ const temples = DEDICATED.map((line, i) => {
   const dim = dimensions.get(fold(name)); if (!dim) unmatchedDim.push(name);
   const elevFt = elevations.get(fold(name)); if (elevFt == null) unmatchedElev.push(name);
   const heightFt = heights.get(fold(name));
+  const ex = extra.get(fold(name)) || {};
   return {
     slug: slugify(name),
     name,
@@ -106,6 +135,17 @@ const temples = DEDICATED.map((line, i) => {
     lat: c ? c.lat : null,
     lon: c ? c.lon : null,
     address,
+    announced: ex.announced || null,
+    groundbreaking: ex.groundbreaking || null,
+    groundbrokenBy: ex.groundbrokenBy || null,
+    openHouseStart: ex.openHouseStart || null,
+    openHouseEnd: ex.openHouseEnd || null,
+    openHouseDays: ex.openHouseDays ? parseInt(ex.openHouseDays, 10) : null,
+    exteriorFinish: ex.exteriorFinish || null,
+    architecturalFeatures: ex.architecturalFeatures || null,
+    rededicated: ex.rededicated || null,
+    rededicatedBy: ex.rededicatedBy || null,
+    announcedBy: null,
     dedicated: dedicated || null,
     dedicatedBy: dedicatedBy || null,
     siteAcres: siteAcres ? parseFloat(siteAcres) : null,
@@ -114,15 +154,63 @@ const temples = DEDICATED.map((line, i) => {
     ordinanceRooms: dim ? dim.ordinanceRooms : null,
     elevationFt: elevFt != null && !isNaN(elevFt) ? elevFt : null,
     photo: null,
+    rendering: null,
   };
 });
+
+// Not-yet-dedicated temples (Announced / Under Construction): Wikipedia's "List of temples" page for
+// status, coordinates (Wikidata map links where present) and groundbreaking/announcement dates where the
+// official site doesn't have them yet; churchofjesuschristtemples.org for the richer per-page facts;
+// OpenStreetMap Nominatim for geocoding the handful with no site yet, and for every address (reverse
+// geocoded uniformly for consistency) -- see extract-undedicated.js / geocode-undedicated.js /
+// address-undedicated.js / extract-undedicated-facts.js. No "number" (dedication order isn't settled)
+// and never a photo -- only the official architectural rendering, where the Church has published one
+// (see fetch-renderings.js), clearly labelled wherever it's shown so it can't be mistaken for a photo.
+const undedicatedTemples = UNDEDICATED_RAW.map(line => {
+  const [name, status, address, lat, lon, announced, announcedBy, groundbreaking, groundbrokenBy, siteAcres, floorAreaSqFt, exteriorFinish, architecturalFeatures] = line.split('|');
+  const slug = slugify(name);
+  return {
+    slug,
+    name,
+    number: null,
+    status,
+    lat: lat ? parseFloat(lat) : null,
+    lon: lon ? parseFloat(lon) : null,
+    address: address || null,
+    announced: announced || null,
+    announcedBy: announcedBy || null,
+    groundbreaking: groundbreaking || null,
+    groundbrokenBy: groundbrokenBy || null,
+    openHouseStart: null,
+    openHouseEnd: null,
+    openHouseDays: null,
+    exteriorFinish: exteriorFinish || null,
+    architecturalFeatures: architecturalFeatures || null,
+    rededicated: null,
+    rededicatedBy: null,
+    dedicated: null,
+    dedicatedBy: null,
+    siteAcres: siteAcres ? parseFloat(siteAcres) : null,
+    floorAreaSqFt: floorAreaSqFt ? parseInt(floorAreaSqFt, 10) : null,
+    heightFt: null,
+    ordinanceRooms: null,
+    elevationFt: null,
+    photo: null,
+    rendering: loadRendering(slug),
+  };
+});
+temples.push(...undedicatedTemples);
 temples.forEach(t => { t.history = history(t); });
 
-console.log('Total dedicated temples:', temples.length);
+const dedicatedCount = temples.filter(t => t.status === 'dedicated' || t.status === 'under-renovation' || t.status === 'temporarily-closed').length;
+console.log('Dedicated temples:', dedicatedCount);
+console.log('Undedicated temples:', undedicatedTemples.length, '(' + undedicatedTemples.filter(t => t.status === 'announced').length + ' announced, ' + undedicatedTemples.filter(t => t.status === 'under-construction').length + ' under construction)');
+console.log('With a rendering:', undedicatedTemples.filter(t => t.rendering).length + '/' + undedicatedTemples.length);
+console.log('Total temples in pack:', temples.length);
 console.log('Unmatched coordinates (' + unmatched.length + '):', unmatched.join('; ') || '(none)');
 console.log('Unmatched dimensions/ordinance rooms (' + unmatchedDim.length + '):', unmatchedDim.join('; ') || '(none)');
 console.log('Unmatched elevations (' + unmatchedElev.length + '):', unmatchedElev.join('; ') || '(none)');
-console.log('With height:', temples.filter(t => t.heightFt != null).length + '/' + temples.length + ' (not published for the rest, mostly smaller temple designs)');
+console.log('With height:', temples.filter(t => t.heightFt != null).length + '/' + dedicatedCount + ' dedicated temples (not published for the rest, mostly smaller temple designs)');
 
 // Reuse the Leaflet engine from church-map.json, but a WORLDWIDE land/lake/river dataset (unlike
 // church-map.json's, which is cropped to the Bible lands + Europe) -- temples exist everywhere,
@@ -133,7 +221,7 @@ const worldLand = JSON.parse(fs.readFileSync(path.join(__dirname, 'world-land.js
 const borders = JSON.parse(fs.readFileSync(path.join(__dirname, 'world-borders.json'), 'utf8'));
 const pack = {
   v: 1,
-  source: 'Dedication facts: Wikipedia "List of temples..." (CC BY-SA). Coordinates: Wikidata (CC0). Ordinance room counts, elevation and building height: churchofjesuschristtemples.org (facts only). Base map and boundaries: Natural Earth (public domain). Map engine: Leaflet (BSD-2-Clause).',
+  source: 'Dedication facts: Wikipedia "List of temples..." (CC BY-SA). Coordinates: Wikidata (CC0). Ordinance room counts, elevation, building height, announcement/groundbreaking/open-house/rededication dates, exterior finish and architectural features: churchofjesuschristtemples.org (facts only). Undedicated temples’ status, coordinates and dates: Wikipedia "List of temples..." (CC BY-SA). Geocoding and addresses: OpenStreetMap Nominatim, © OpenStreetMap contributors (ODbL). Undedicated-temple renderings: churchofjesuschrist.org, under its published media-use terms (never a photo; always labelled as a rendering). Base map and boundaries: Natural Earth (public domain). Map engine: Leaflet (BSD-2-Clause).',
   temples,
   land: worldLand,
   borders: borders.borders,
@@ -156,7 +244,7 @@ const entry = {
   kind: 'temple-map',
   name: 'Interactive Map of Latter-day Temples',
   year: '',
-  license: 'Dedication facts: Wikipedia, "List of temples of the Church of Jesus Christ of Latter-day Saints" (CC BY-SA 4.0). Coordinates: Wikidata (CC0). Ordinance room counts, elevation and building height: churchofjesuschristtemples.org (facts only). Base map: Natural Earth (public domain). Map engine: Leaflet (BSD-2-Clause).',
+  license: 'Dedication facts: Wikipedia, "List of temples of the Church of Jesus Christ of Latter-day Saints" (CC BY-SA 4.0). Coordinates: Wikidata (CC0). Ordinance room counts, elevation, building height, announcement/groundbreaking/open-house/rededication dates, exterior finish and architectural features: churchofjesuschristtemples.org (facts only). Undedicated temples’ status, coordinates and dates: Wikipedia (CC BY-SA 4.0). Geocoding and addresses: OpenStreetMap Nominatim, © OpenStreetMap contributors (ODbL). Undedicated-temple renderings: churchofjesuschrist.org, under its published media-use terms. Base map: Natural Earth (public domain). Map engine: Leaflet (BSD-2-Clause).',
   file: 'map/temples.json',
   bytes,
   sha256,

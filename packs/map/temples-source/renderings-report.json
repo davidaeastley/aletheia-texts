@@ -1,0 +1,770 @@
+[
+ {
+  "name": "Pago Pago American Samoa Temple",
+  "skipped": "public open house already past -- will get a real photo once dedicated"
+ },
+ {
+  "name": "Fort Worth Texas Temple",
+  "skipped": "public open house already past -- will get a real photo once dedicated"
+ },
+ {
+  "name": "Knoxville Tennessee Temple",
+  "slug": "knoxville-tennessee",
+  "bytes": 112845
+ },
+ {
+  "name": "Smithfield Utah Temple",
+  "slug": "smithfield-utah",
+  "bytes": 107670
+ },
+ {
+  "name": "Port Moresby Papua New Guinea Temple",
+  "slug": "port-moresby-papua-new-guinea",
+  "bytes": 79338
+ },
+ {
+  "name": "Bengaluru India Temple",
+  "slug": "bengaluru-india",
+  "bytes": 126782
+ },
+ {
+  "name": "Neiafu Tonga Temple",
+  "slug": "neiafu-tonga",
+  "bytes": 88414
+ },
+ {
+  "name": "Freetown Sierra Leone Temple",
+  "slug": "freetown-sierra-leone",
+  "bytes": 108318
+ },
+ {
+  "name": "Lubumbashi Democratic Republic of the Congo Temple",
+  "slug": "lubumbashi-democratic-republic-of-the-congo",
+  "bytes": 59739
+ },
+ {
+  "name": "Heber Valley Utah Temple",
+  "slug": "heber-valley-utah",
+  "bytes": 104233
+ },
+ {
+  "name": "Querétaro Mexico Temple",
+  "slug": "queretaro-mexico",
+  "bytes": 89306
+ },
+ {
+  "name": "Port Vila Vanuatu Temple",
+  "slug": "port-vila-vanuatu",
+  "bytes": 86862
+ },
+ {
+  "name": "Kaohsiung Taiwan Temple",
+  "slug": "kaohsiung-taiwan",
+  "bytes": 95721
+ },
+ {
+  "name": "Teton River Idaho Temple",
+  "slug": "teton-river-idaho",
+  "bytes": 122278
+ },
+ {
+  "name": "Santa Cruz Bolivia Temple",
+  "slug": "santa-cruz-bolivia",
+  "bytes": 113327
+ },
+ {
+  "name": "Ribeirão Preto Brazil Temple",
+  "slug": "ribeirao-preto-brazil",
+  "bytes": 106878
+ },
+ {
+  "name": "Londrina Brazil Temple",
+  "slug": "londrina-brazil",
+  "bytes": 120136
+ },
+ {
+  "name": "Santiago West Chile Temple",
+  "slug": "santiago-west-chile",
+  "bytes": 120958
+ },
+ {
+  "name": "Austin Texas Temple",
+  "slug": "austin-texas",
+  "bytes": 96351
+ },
+ {
+  "name": "Cagayan de Oro Philippines Temple",
+  "slug": "cagayan-de-oro-philippines",
+  "bytes": 127216
+ },
+ {
+  "name": "Tarawa Kiribati Temple",
+  "slug": "tarawa-kiribati",
+  "bytes": 73999
+ },
+ {
+  "name": "Grand Rapids Michigan Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/grand-rapids-michigan-temple?lang=eng"
+ },
+ {
+  "name": "Tacloban City Philippines Temple",
+  "slug": "tacloban-city-philippines",
+  "bytes": 89844
+ },
+ {
+  "name": "Cali Colombia Temple",
+  "slug": "cali-colombia",
+  "bytes": 155292
+ },
+ {
+  "name": "Antananarivo Madagascar Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/antananarivo-madagascar-temple?lang=eng"
+ },
+ {
+  "name": "Birmingham England Temple",
+  "slug": "birmingham-england",
+  "bytes": 123352
+ },
+ {
+  "name": "Lethbridge Alberta Temple",
+  "slug": "lethbridge-alberta",
+  "bytes": 94985
+ },
+ {
+  "name": "Lagos Nigeria Temple",
+  "slug": "lagos-nigeria",
+  "bytes": 104720
+ },
+ {
+  "name": "Natal Brazil Temple",
+  "slug": "natal-brazil",
+  "bytes": 138379
+ },
+ {
+  "name": "Benin City Nigeria Temple",
+  "slug": "benin-city-nigeria",
+  "bytes": 125753
+ },
+ {
+  "name": "Budapest Hungary Temple",
+  "slug": "budapest-hungary",
+  "bytes": 110876
+ },
+ {
+  "name": "Singapore Temple",
+  "slug": "singapore",
+  "bytes": 130868
+ },
+ {
+  "name": "Wellington New Zealand Temple",
+  "slug": "wellington-new-zealand",
+  "bytes": 117160
+ },
+ {
+  "name": "Winchester Virginia Temple",
+  "slug": "winchester-virginia",
+  "bytes": 96214
+ },
+ {
+  "name": "Brazzaville Republic of the Congo Temple",
+  "slug": "brazzaville-republic-of-the-congo",
+  "bytes": 117253
+ },
+ {
+  "name": "Tampa Florida Temple",
+  "slug": "tampa-florida",
+  "bytes": 130404
+ },
+ {
+  "name": "Vancouver Washington Temple",
+  "slug": "vancouver-washington",
+  "bytes": 89698
+ },
+ {
+  "name": "Lone Mountain Nevada Temple",
+  "slug": "lone-mountain-nevada",
+  "bytes": 100562
+ },
+ {
+  "name": "Fairbanks Alaska Temple",
+  "slug": "fairbanks-alaska",
+  "bytes": 86361
+ },
+ {
+  "name": "Kumasi Ghana Temple",
+  "slug": "kumasi-ghana",
+  "bytes": 102557
+ },
+ {
+  "name": "Cape Town South Africa Temple",
+  "slug": "cape-town-south-africa",
+  "bytes": 82521
+ },
+ {
+  "name": "Brussels Belgium Temple",
+  "slug": "brussels-belgium",
+  "bytes": 83981
+ },
+ {
+  "name": "Jacksonville Florida Temple",
+  "slug": "jacksonville-florida",
+  "bytes": 112144
+ },
+ {
+  "name": "João Pessoa Brazil Temple",
+  "slug": "joao-pessoa-brazil",
+  "bytes": 95107
+ },
+ {
+  "name": "Fairview Texas Temple",
+  "slug": "fairview-texas",
+  "bytes": 74731
+ },
+ {
+  "name": "Huehuetenango Guatemala Temple",
+  "slug": "huehuetenango-guatemala",
+  "bytes": 79465
+ },
+ {
+  "name": "Teresina Brazil Temple",
+  "slug": "teresina-brazil",
+  "bytes": 107246
+ },
+ {
+  "name": "Springfield Missouri Temple",
+  "slug": "springfield-missouri",
+  "bytes": 101226
+ },
+ {
+  "name": "Missoula Montana Temple",
+  "slug": "missoula-montana",
+  "bytes": 116406
+ },
+ {
+  "name": "Santos Brazil Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/santos-brazil-temple?lang=eng"
+ },
+ {
+  "name": "Naga Philippines Temple",
+  "slug": "naga-philippines",
+  "bytes": 92666
+ },
+ {
+  "name": "Huntsville Alabama Temple",
+  "slug": "huntsville-alabama",
+  "bytes": 102084
+ },
+ {
+  "name": "Tulsa Oklahoma Temple",
+  "slug": "tulsa-oklahoma",
+  "bytes": 87480
+ },
+ {
+  "name": "Victoria British Columbia Temple",
+  "slug": "victoria-british-columbia",
+  "bytes": 68412
+ },
+ {
+  "name": "Coeur d'Alene Idaho Temple",
+  "error": "page HTTP 404",
+  "url": "https://www.churchofjesuschrist.org/temples/details/coeur-dalene-idaho-temple?lang=eng"
+ },
+ {
+  "name": "Colorado Springs Colorado Temple",
+  "slug": "colorado-springs-colorado",
+  "bytes": 80445
+ },
+ {
+  "name": "Barcelona Spain Temple",
+  "slug": "barcelona-spain",
+  "bytes": 121013
+ },
+ {
+  "name": "Iquitos Peru Temple",
+  "slug": "iquitos-peru",
+  "bytes": 59166
+ },
+ {
+  "name": "Maceió Brazil Temple",
+  "slug": "maceio-brazil",
+  "bytes": 109046
+ },
+ {
+  "name": "Vienna Austria Temple",
+  "slug": "vienna-austria",
+  "bytes": 70408
+ },
+ {
+  "name": "Cincinnati Ohio Temple",
+  "slug": "cincinnati-ohio",
+  "bytes": 107256
+ },
+ {
+  "name": "Piura Peru Temple",
+  "slug": "piura-peru",
+  "bytes": 91730
+ },
+ {
+  "name": "Cuernavaca Mexico Temple",
+  "slug": "cuernavaca-mexico",
+  "bytes": 106736
+ },
+ {
+  "name": "La Paz Bolivia Temple",
+  "slug": "la-paz-bolivia",
+  "bytes": 138930
+ },
+ {
+  "name": "Eket Nigeria Temple",
+  "slug": "eket-nigeria",
+  "bytes": 87237
+ },
+ {
+  "name": "Calabar Nigeria Temple",
+  "slug": "calabar-nigeria",
+  "bytes": 81301
+ },
+ {
+  "name": "Viña del Mar Chile Temple",
+  "slug": "vina-del-mar-chile",
+  "bytes": 70148
+ },
+ {
+  "name": "Lehi Utah Temple",
+  "slug": "lehi-utah",
+  "bytes": 126381
+ },
+ {
+  "name": "Russia Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/russia-temple?lang=eng"
+ },
+ {
+  "name": "Dubai United Arab Emirates Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/dubai-united-arab-emirates-temple?lang=eng"
+ },
+ {
+  "name": "Shanghai People's Republic of China Temple",
+  "error": "page HTTP 404",
+  "url": "https://www.churchofjesuschrist.org/temples/details/shanghai-peoples-republic-of-china-temple?lang=eng"
+ },
+ {
+  "name": "São Paulo East Brazil Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/sao-paulo-east-brazil-temple?lang=eng"
+ },
+ {
+  "name": "Oslo Norway Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/oslo-norway-temple?lang=eng"
+ },
+ {
+  "name": "Beira Mozambique Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/beira-mozambique-temple?lang=eng"
+ },
+ {
+  "name": "Monrovia Liberia Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/monrovia-liberia-temple?lang=eng"
+ },
+ {
+  "name": "Kananga Democratic Republic of the Congo Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/kananga-democratic-republic-of-the-congo-temple?lang=eng"
+ },
+ {
+  "name": "Culiacán Mexico Temple",
+  "slug": "culiacan-mexico",
+  "bytes": 68413
+ },
+ {
+  "name": "Vitória Brazil Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/vitoria-brazil-temple?lang=eng"
+ },
+ {
+  "name": "Cusco Peru Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/cusco-peru-temple?lang=eng"
+ },
+ {
+  "name": "Mexico City Benemérito Mexico Temple",
+  "slug": "mexico-city-benemerito-mexico",
+  "bytes": 95875
+ },
+ {
+  "name": "Busan Korea Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/busan-korea-temple?lang=eng"
+ },
+ {
+  "name": "Santiago Philippines Temple",
+  "slug": "santiago-philippines",
+  "bytes": 80862
+ },
+ {
+  "name": "Chiclayo Peru Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/chiclayo-peru-temple?lang=eng"
+ },
+ {
+  "name": "Buenos Aires City Center Argentina Temple",
+  "slug": "buenos-aires-city-center-argentina",
+  "bytes": 113834
+ },
+ {
+  "name": "Tacoma Washington Temple",
+  "slug": "tacoma-washington",
+  "bytes": 101918
+ },
+ {
+  "name": "Pachuca Mexico Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/pachuca-mexico-temple?lang=eng"
+ },
+ {
+  "name": "Toluca Mexico Temple",
+  "slug": "toluca-mexico",
+  "bytes": 101383
+ },
+ {
+  "name": "Tula Mexico Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/tula-mexico-temple?lang=eng"
+ },
+ {
+  "name": "Retalhuleu Guatemala Temple",
+  "slug": "retalhuleu-guatemala",
+  "bytes": 91867
+ },
+ {
+  "name": "Tuguegarao City Philippines Temple",
+  "slug": "tuguegarao-city-philippines",
+  "bytes": 106105
+ },
+ {
+  "name": "Iloilo Philippines Temple",
+  "slug": "iloilo-philippines",
+  "bytes": 107828
+ },
+ {
+  "name": "Jakarta Indonesia Temple",
+  "error": "image HTTP 400",
+  "url": "https://www.churchofjesuschrist.org/imgs/3ruqdhoofk452hsw9pqcfpi4qb38lz6urgym1euw/full/900,/0/default"
+ },
+ {
+  "name": "Hamburg Germany Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/hamburg-germany-temple?lang=eng"
+ },
+ {
+  "name": "Sunnyvale California Temple",
+  "slug": "sunnyvale-california",
+  "bytes": 88949
+ },
+ {
+  "name": "Bakersfield California Temple",
+  "slug": "bakersfield-california",
+  "bytes": 112103
+ },
+ {
+  "name": "Charlotte North Carolina Temple",
+  "slug": "charlotte-north-carolina",
+  "bytes": 93079
+ },
+ {
+  "name": "Harrisburg Pennsylvania Temple",
+  "slug": "harrisburg-pennsylvania",
+  "bytes": 126686
+ },
+ {
+  "name": "Savai'i Samoa Temple",
+  "error": "page HTTP 404",
+  "url": "https://www.churchofjesuschrist.org/temples/details/savaii-samoa-temple?lang=eng"
+ },
+ {
+  "name": "Cancún Mexico Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/cancun-mexico-temple?lang=eng"
+ },
+ {
+  "name": "Huancayo Peru Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/huancayo-peru-temple?lang=eng"
+ },
+ {
+  "name": "Goiânia Brazil Temple",
+  "slug": "goiania-brazil",
+  "bytes": 95027
+ },
+ {
+  "name": "Cape Coast Ghana Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/cape-coast-ghana-temple?lang=eng"
+ },
+ {
+  "name": "Luanda Angola Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/luanda-angola-temple?lang=eng"
+ },
+ {
+  "name": "Mbuji-Mayi Democratic Republic of the Congo Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/mbuji-mayi-democratic-republic-of-the-congo-temple?lang=eng"
+ },
+ {
+  "name": "Laoag Philippines Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/laoag-philippines-temple?lang=eng"
+ },
+ {
+  "name": "Osaka Japan Temple",
+  "slug": "osaka-japan",
+  "bytes": 109547
+ },
+ {
+  "name": "Kahului Hawaii Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/kahului-hawaii-temple?lang=eng"
+ },
+ {
+  "name": "Roanoke Virginia Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/roanoke-virginia-temple?lang=eng"
+ },
+ {
+  "name": "Ulaanbaatar Mongolia Temple",
+  "slug": "ulaanbaatar-mongolia",
+  "bytes": 76699
+ },
+ {
+  "name": "Uturoa French Polynesia Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/uturoa-french-polynesia-temple?lang=eng"
+ },
+ {
+  "name": "Chihuahua Mexico Temple",
+  "slug": "chihuahua-mexico",
+  "bytes": 107134
+ },
+ {
+  "name": "Florianópolis Brazil Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/florianopolis-brazil-temple?lang=eng"
+ },
+ {
+  "name": "Rosario Argentina Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/rosario-argentina-temple?lang=eng"
+ },
+ {
+  "name": "Edinburgh Scotland Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/edinburgh-scotland-temple?lang=eng"
+ },
+ {
+  "name": "Brisbane Australia South Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/brisbane-australia-south-temple?lang=eng"
+ },
+ {
+  "name": "Yuma Arizona Temple",
+  "slug": "yuma-arizona",
+  "bytes": 87289
+ },
+ {
+  "name": "Fort Bend Texas Temple",
+  "slug": "fort-bend-texas",
+  "bytes": 85307
+ },
+ {
+  "name": "Des Moines Iowa Temple",
+  "slug": "des-moines-iowa",
+  "bytes": 91131
+ },
+ {
+  "name": "Honolulu Hawaii Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/honolulu-hawaii-temple?lang=eng"
+ },
+ {
+  "name": "West Jordan Utah Temple",
+  "slug": "west-jordan-utah",
+  "bytes": 82984
+ },
+ {
+  "name": "Maracaibo Venezuela Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/maracaibo-venezuela-temple?lang=eng"
+ },
+ {
+  "name": "Juchitan de Zaragoza Mexico Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/juchitan-de-zaragoza-mexico-temple?lang=eng"
+ },
+ {
+  "name": "Santa Ana El Salvador Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/santa-ana-el-salvador-temple?lang=eng"
+ },
+ {
+  "name": "Medellín Colombia Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/medellin-colombia-temple?lang=eng"
+ },
+ {
+  "name": "Santiago Dominican Republic Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/santiago-dominican-republic-temple?lang=eng"
+ },
+ {
+  "name": "Puerto Montt Chile Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/puerto-montt-chile-temple?lang=eng"
+ },
+ {
+  "name": "Dublin Ireland Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/dublin-ireland-temple?lang=eng"
+ },
+ {
+  "name": "Milan Italy Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/milan-italy-temple?lang=eng"
+ },
+ {
+  "name": "Abuja Nigeria Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/abuja-nigeria-temple?lang=eng"
+ },
+ {
+  "name": "Kampala Uganda Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/kampala-uganda-temple?lang=eng"
+ },
+ {
+  "name": "Maputo Mozambique Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/maputo-mozambique-temple?lang=eng"
+ },
+ {
+  "name": "Queen Creek Arizona Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/queen-creek-arizona-temple?lang=eng"
+ },
+ {
+  "name": "El Paso Texas Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/el-paso-texas-temple?lang=eng"
+ },
+ {
+  "name": "Milwaukee Wisconsin Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/milwaukee-wisconsin-temple?lang=eng"
+ },
+ {
+  "name": "Summit New Jersey Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/summit-new-jersey-temple?lang=eng"
+ },
+ {
+  "name": "Price Utah Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/price-utah-temple?lang=eng"
+ },
+ {
+  "name": "Reynosa Mexico Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/reynosa-mexico-temple?lang=eng"
+ },
+ {
+  "name": "Chorrillos Peru Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/chorrillos-peru-temple?lang=eng"
+ },
+ {
+  "name": "Rivera Uruguay Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/rivera-uruguay-temple?lang=eng"
+ },
+ {
+  "name": "Campo Grande Brazil Temple",
+  "slug": "campo-grande-brazil",
+  "bytes": 70148
+ },
+ {
+  "name": "Porto Portugal Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/porto-portugal-temple?lang=eng"
+ },
+ {
+  "name": "Uyo Nigeria Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/uyo-nigeria-temple?lang=eng"
+ },
+ {
+  "name": "San Jose del Monte Philippines Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/san-jose-del-monte-philippines-temple?lang=eng"
+ },
+ {
+  "name": "Nouméa New Caledonia Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/noumea-new-caledonia-temple?lang=eng"
+ },
+ {
+  "name": "Liverpool Australia Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/liverpool-australia-temple?lang=eng"
+ },
+ {
+  "name": "Caldwell Idaho Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/caldwell-idaho-temple?lang=eng"
+ },
+ {
+  "name": "Flagstaff Arizona Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/flagstaff-arizona-temple?lang=eng"
+ },
+ {
+  "name": "Rapid City South Dakota Temple",
+  "slug": "rapid-city-south-dakota",
+  "bytes": 105772
+ },
+ {
+  "name": "Greenville South Carolina Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/greenville-south-carolina-temple?lang=eng"
+ },
+ {
+  "name": "Norfolk Virginia Temple",
+  "slug": "norfolk-virginia",
+  "bytes": 93490
+ },
+ {
+  "name": "Spanish Fork Utah Temple",
+  "slug": "spanish-fork-utah",
+  "bytes": 103884
+ },
+ {
+  "name": "Portland Maine Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/portland-maine-temple?lang=eng"
+ },
+ {
+  "name": "Marysville Washington Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/marysville-washington-temple?lang=eng"
+ },
+ {
+  "name": "Otavalo Ecuador Temple",
+  "skipped": "no rendering published yet (no site selected, most likely)",
+  "url": "https://www.churchofjesuschrist.org/temples/details/otavalo-ecuador-temple?lang=eng"
+ }
+]
