@@ -57,9 +57,9 @@ function parseRows(lines, sheetLabel) {
       notes: notes || null,
       source,
       sheet: sheetLabel,
-      // filled in once the user supplies this collection's scan and it's ingested:
-      songs: null,
-      hasPack: false,
+      // true once music-source/ingest-collection.py has produced this collection's own pack
+      // (packs/music/<id>.json); see that script for the ingestion pipeline.
+      hasPack: fs.existsSync(path.join(__dirname, String(seq).padStart(3, '0') + '-' + slugify(title).slice(0, 60) + '.json')),
     };
   });
 }
