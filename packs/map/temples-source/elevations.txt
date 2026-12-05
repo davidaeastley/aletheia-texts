@@ -1,0 +1,347 @@
+Aba Nigeria Temple|192.2
+Abidjan Ivory Coast Temple|173.1
+Accra Ghana Temple|131.8
+Adelaide Australia Temple|137.7
+Alabang Philippines Temple|57.5
+Albuquerque New Mexico Temple|5729.5
+Anchorage Alaska Temple|193.2
+Antananarivo Madagascar Temple|4095.3
+Antofagasta Chile Temple|66.5
+Apia Samoa Temple|36.6
+Arequipa Peru Temple|7970.0
+Asunción Paraguay Temple|356.3
+Atlanta Georgia Temple|1092.1
+Auckland New Zealand Temple|196.9
+Austin Texas Temple|897.6
+Bacolod Philippines Temple|93.1
+Bahía Blanca Argentina Temple|134.1
+Bakersfield California Temple|366.0
+Bangkok Thailand Temple|12.0
+Barcelona Spain Temple|573.0
+Barranquilla Colombia Temple|174.1
+Baton Rouge Louisiana Temple|18.0
+Beira Mozambique Temple|15.1
+Belém Brazil Temple|39.9
+Belo Horizonte Brazil Temple|2741.0
+Bengaluru India Temple|2958.8
+Benin City Nigeria Temple|258.2
+Bentonville Arkansas Temple|1268.6
+Bern Switzerland Temple|1878.2
+Billings Montana Temple|3444.6
+Birmingham Alabama Temple|662.0
+Birmingham England Temple|314.0
+Bismarck North Dakota Temple|1850.6
+Bogotá Colombia Temple|8371.6
+Boise Idaho Temple|2754.4
+Boston Massachusetts Temple|331.2
+Bountiful Utah Temple|5160.8
+Brasília Brazil Temple|3387.0
+Brazzaville Republic of the Congo Temple|995.7
+Brigham City Utah Temple|4454.5
+Brisbane Australia Temple|76.5
+Brussels Belgium Temple|227.8
+Budapest Hungary Temple|474.3
+Buenos Aires Argentina Temple|42.9
+Buenos Aires City Center Argentina Temple|42.8
+Burley Idaho Temple|4188.9
+Cagayan de Oro Philippines Temple|28.4
+Calabar Nigeria Temple|207.5
+Caldwell Idaho Temple|2482.3
+Calgary Alberta Temple|4120.2
+Cali Colombia Temple|3167.0
+Campinas Brazil Temple|2446.3
+Campo Grande Brazil Temple|2094.0
+Cape Town South Africa Temple|27.9
+Caracas Venezuela Temple|2865.1
+Cardston Alberta Temple|3780.2
+Casper Wyoming Temple|5348.0
+Cebu City Philippines Temple|194.8
+Cedar City Utah Temple|5931.4
+Charlotte North Carolina Temple|752.4
+Chicago Illinois Temple|685.4
+Chihuahua Mexico Temple|5043.6
+Cincinnati Ohio Temple|883.8
+Ciudad Juárez Mexico Temple|3709.3
+Cleveland Ohio Temple|733.0
+Cobán Guatemala Temple|4346.7
+Cochabamba Bolivia Temple|8697.0
+Cody Wyoming Temple|5134.9
+Coeur d'Alene Idaho Temple|2273.9
+Colonia Juárez Chihuahua Mexico Temple|5108.1
+Colorado Springs Colorado Temple|6985.5
+Columbia River Washington Temple|538.0
+Columbia South Carolina Temple|307.5
+Columbus Ohio Temple|858.9
+Concepción Chile Temple|56.9
+Copenhagen Denmark Temple|27.2
+Córdoba Argentina Temple|1447.5
+Cuernavaca Mexico Temple|5158.5
+Culiacán Mexico Temple|97.6
+Curitiba Brazil Temple|3145.7
+Cusco Peru Temple|11333.2
+Dallas Texas Temple|617.7
+Davao Philippines Temple|68.4
+Denver Colorado Temple|5728.8
+Des Moines Iowa Temple|914.4
+Deseret Peak Utah Temple|4603.4
+Detroit Michigan Temple|796.5
+Draper Utah Temple|5136.5
+Durban South Africa Temple|337.4
+Edmonton Alberta Temple|2205.3
+Eket Nigeria Temple|80.8
+El Paso Texas Temple|4101.8
+Elko Nevada Temple|5133.9
+Ephraim Utah Temple|5567.3
+Fairbanks Alaska Temple|445.4
+Fairview Texas Temple|656.5
+Farmington New Mexico Temple|5638.7
+Feather River California Temple|60.4
+Flagstaff Arizona Temple|6828.1
+Florianópolis Brazil Temple|32.4
+Fort Bend Texas Temple|63.4
+Fort Collins Colorado Temple|4921.8
+Fort Lauderdale Florida Temple|5.6
+Fort Worth Texas Temple|768.0
+Fortaleza Brazil Temple|202.2
+Frankfurt Germany Temple|669.9
+Freetown Sierra Leone Temple|97.2
+Freiberg Germany Temple|1400.5
+Fresno California Temple|319.5
+Fukuoka Japan Temple|81.0
+Gilbert Arizona Temple|1269.6
+Goiânia Brazil Temple|2819.7
+Grand Junction Colorado Temple|4692.0
+Grand Rapids Michigan Temple|786.7
+Greenville South Carolina Temple|953.3
+Guadalajara Mexico Temple|5349.3
+Guatemala City Guatemala Temple|5148.6
+Guayaquil Ecuador Temple|58.1
+Halifax Nova Scotia Temple|209.8
+Hamburg Germany Temple|26.1
+Hamilton New Zealand Temple|131.2
+Harare Zimbabwe Temple|4990.8
+Harrisburg Pennsylvania Temple|493.5
+Hartford Connecticut Temple|179.8
+Heber Valley Utah Temple|5711.2
+Helena Montana Temple|3768.9
+Helsinki Finland Temple|87.1
+Hermosillo Sonora Mexico Temple|758.8
+Hong Kong China Temple|102.0
+Houston Texas Temple|116.2
+Huehuetenango Guatemala Temple|6163.2
+Huntsville Alabama Temple|714.6
+Idaho Falls Idaho Temple|4716.3
+Iloilo Philippines Temple|42.5
+Indianapolis Indiana Temple|849.9
+Iquitos Peru Temple|317.5
+Jacksonville Florida Temple|18.5
+Jakarta Indonesia Temple|68.1
+João Pessoa Brazil Temple|10.4
+Johannesburg South Africa Temple|5765.0
+Jordan River Utah Temple|4438.4
+Kahului Hawaii Temple|230.9
+Kananga Democratic Republic of the Congo Temple|2092.5
+Kansas City Missouri Temple|875.7
+Kaohsiung Taiwan Temple|28.7
+Kinshasa Democratic Republic of the Congo Temple|914.0
+Knoxville Tennessee Temple|989.3
+Kona Hawaii Temple|198.4
+Kumasi Ghana Temple|918.0
+Kyiv Ukraine Temple|562.5
+La Paz Bolivia Temple|10680.1
+Lagos Nigeria Temple|5.7
+Laie Hawaii Temple|29.2
+Las Vegas Nevada Temple|1946.8
+Layton Utah Temple|4468.5
+Lehi Utah Temple|4987.7
+Lethbridge Alberta Temple|3074.2
+Lima Peru Los Olivos Temple|332.4
+Lima Peru Temple|812.7
+Lindon Utah Temple|4817.9
+Lisbon Portugal Temple|45.5
+Logan Utah Temple|4632.2
+London England Temple|196.8
+Londrina Brazil Temple|1813.3
+Lone Mountain Nevada Temple|2557.1
+Los Angeles California Temple|289.9
+Louisville Kentucky Temple|785.7
+Lubbock Texas Temple|3293.7
+Lubumbashi Democratic Republic of the Congo Temple|4074.3
+Maceió Brazil Temple|229.1
+Madrid Spain Temple|2236.2
+Managua Nicaragua Temple|817.9
+Manaus Brazil Temple|106.9
+Manhattan New York Temple|80.3
+Manila Philippines Temple|167.9
+Manti Utah Temple|5657.2
+Maracaibo Venezuela Temple|115.7
+McAllen Texas Temple|107.2
+Medellín Colombia Temple|4902.4
+Medford Oregon Temple|1272.5
+Melbourne Australia Temple|314.1
+Memphis Tennessee Temple|323.7
+Mendoza Argentina Temple|2832.1
+Mérida Mexico Temple|34.7
+Meridian Idaho Temple|2563.2
+Mesa Arizona Temple|1240.0
+Mexico City Benemérito Mexico Temple|7369.1
+Mexico City Mexico Temple|7305.6
+Miraflores Guatemala City Guatemala Temple|4953.4
+Missoula Montana Temple|3137.3
+Modesto California Temple|81.3
+Monterrey Mexico Temple|1960.4
+Montevideo Uruguay Temple|41.4
+Monticello Utah Temple|7098.4
+Montpelier Idaho Temple|5969.2
+Montreal Quebec Temple|46.5
+Moses Lake Washington Temple|1157.7
+Mount Timpanogos Utah Temple|4764.3
+Naga Philippines Temple|41.4
+Nairobi Kenya Temple|6082.0
+Nashville Tennessee Temple|653.1
+Natal Brazil Temple|129.4
+Nauvoo Illinois Temple|650.0
+Neiafu Tonga Temple|101.7
+Newport Beach California Temple|196.1
+Norfolk Virginia Temple|15.9
+Nuku'alofa Tonga Temple|49.7
+Oakland California Temple|664.3
+Oaxaca Mexico Temple|5040.9
+Ogden Utah Temple|4299.5
+Okinawa Japan Temple|141.9
+Oklahoma City Oklahoma Temple|1202.3
+Oquirrh Mountain Utah Temple|4783.7
+Orem Utah Temple|4539.7
+Orlando Florida Temple|193.8
+Osaka Japan Temple|290.2
+Oslo Norway Temple|110.4
+Otavalo Ecuador Temple|8587.6
+Pachuca Mexico Temple|7789.6
+Pago Pago American Samoa Temple|61.0
+Palmyra New York Temple|578.9
+Panama City Panama Temple|121.8
+Papeete Tahiti Temple|71.1
+Paris France Temple|390.5
+Payson Utah Temple|4691.9
+Perth Australia Temple|92.5
+Philadelphia Pennsylvania Temple|32.6
+Phnom Penh Cambodia Temple|35.3
+Phoenix Arizona Temple|1388.2
+Pittsburgh Pennsylvania Temple|1076.9
+Piura Peru Temple|113.2
+Pocatello Idaho Temple|4990.0
+Port Moresby Papua New Guinea Temple|82.9
+Port Vila Vanuatu Temple|64.1
+Port-au-Prince Haiti Temple|674.7
+Portland Oregon Temple|235.8
+Porto Alegre Brazil Temple|307.7
+Praia Cape Verde Temple|17.9
+Preston England Temple|361.9
+Provo City Center Temple|4547.2
+Provo Utah Rock Canyon Temple|4876.1
+Puebla Mexico Temple|7002.4
+Puerto Montt Chile Temple|189.2
+Queen Creek Arizona Temple|1457.1
+Querétaro Mexico Temple|5954.3
+Quetzaltenango Guatemala Temple|7958.7
+Quito Ecuador Temple|7864.2
+Raleigh North Carolina Temple|447.6
+Rapid City South Dakota Temple|3816.5
+Recife Brazil Temple|15.0
+Red Cliffs Utah Temple|2618.4
+Redlands California Temple|1722.8
+Regina Saskatchewan Temple|1889.8
+Reno Nevada Temple|5196.0
+Retalhuleu Guatemala Temple|978.5
+Rexburg Idaho Temple|5087.0
+Ribeirão Preto Brazil Temple|2011.2
+Richmond Virginia Temple|280.7
+Rio de Janeiro Brazil Temple|9.4
+Rivera Uruguay Temple|673.3
+Rome Italy Temple|167.2
+Rosario Argentina Temple|78.9
+Sacramento California Temple|257.0
+Salt Lake Temple|4335.2
+Salta Argentina Temple|3982.7
+Salvador Brazil Temple|82.8
+San Antonio Texas Temple|1225.6
+San Diego California Temple|338.3
+San José Costa Rica Temple|3108.1
+San Juan Puerto Rico Temple|223.2
+San Luis Potosí Mexico Temple|6169.3
+San Pedro Sula Honduras Temple|324.0
+San Salvador El Salvador Temple|2710.3
+Santa Cruz Bolivia Temple|1321.5
+Santiago Chile Temple|1950.9
+Santiago Philippines Temple|260.4
+Santiago West Chile Temple|1582.2
+Santo Domingo Dominican Republic Temple|132.5
+Santos Brazil Temple|11.6
+São Paulo Brazil Temple|2416.2
+São Paulo East Brazil Temple|2564.6
+Sapporo Japan Temple|65.0
+Saratoga Springs Utah Temple|4652.7
+Savai'i Samoa Temple|88.3
+Seattle Washington Temple|412.7
+Seoul Korea Temple|83.3
+Singapore Temple|18.6
+Smithfield Utah Temple|4506.1
+Snowflake Arizona Temple|5746.7
+Spanish Fork Utah Temple|4730.9
+Spokane Washington Temple|2023.4
+Springfield Missouri Temple|1275.0
+St. George Utah Temple|2679.0
+St. Louis Missouri Temple|581.8
+St. Paul Minnesota Temple|1043.9
+Star Valley Wyoming Temple|6218.9
+Stockholm Sweden Temple|138.3
+Sunnyvale California Temple|181.3
+Suva Fiji Temple|308.3
+Sydney Australia Temple|418.2
+Syracuse Utah Temple|4275.9
+Tacloban City Philippines Temple|26.8
+Tacoma Washington Temple|200.3
+Taipei Taiwan Temple|16.0
+Tallahassee Florida Temple|204.4
+Tampa Florida Temple|24.2
+Tampico Mexico Temple|73.0
+Tarawa Kiribati Temple|25.5
+Taylorsville Utah Temple|4335.8
+Tegucigalpa Honduras Temple|3498.1
+Teresina Brazil Temple|213.7
+Teton River Idaho Temple|4876.9
+The Gila Valley Arizona Temple|2893.7
+The Hague Netherlands Temple|-3.5
+Tijuana Mexico Temple|172.4
+Tokyo Japan Temple|80.9
+Toluca Mexico Temple|8695.6
+Toronto Ontario Temple|797.8
+Torreón Mexico Temple|3726.1
+Trujillo Peru Temple|126.2
+Tucson Arizona Temple|2764.0
+Tuguegarao City Philippines Temple|102.5
+Tulsa Oklahoma Temple|727.8
+Tuxtla Gutiérrez Mexico Temple|1883.0
+Twin Falls Idaho Temple|3676.3
+Ulaanbaatar Mongolia Temple|4270.1
+Urdaneta Philippines Temple|93.4
+Vancouver British Columbia Temple|251.4
+Vancouver Washington Temple|267.7
+Veracruz Mexico Temple|48.6
+Vernal Utah Temple|5358.0
+Victoria British Columbia Temple|338.1
+Vienna Austria Temple|616.5
+Villahermosa Mexico Temple|62.1
+Viña del Mar Chile Temple|52.5
+Vitória Brazil Temple|0.2
+Washington D.C. Temple|289.4
+Wellington New Zealand Temple|70.1
+West Jordan Utah Temple|5308.1
+Wichita Kansas Temple|1327.7
+Willamette Valley Oregon Temple|429.4
+Winchester Virginia Temple|820.0
+Winnipeg Manitoba Temple|766.2
+Winter Quarters Nebraska Temple|1158.6
+Yigo Guam Temple|487.1
+Yorba Linda California Temple|361.8
+Yuma Arizona Temple|210.6

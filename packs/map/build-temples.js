@@ -10,17 +10,36 @@ const crypto = require('crypto');
 const SRC = path.join(__dirname, 'temples-source');
 const DEDICATED = fs.readFileSync(path.join(SRC, 'dedicated.txt'), 'utf8').split('\n').map(l => l.trim()).filter(Boolean);
 const COORDS_RAW = fs.readFileSync(path.join(SRC, 'coords.txt'), 'utf8').split('\n').map(l => l.trim()).filter(Boolean);
+const DIMENSIONS_RAW = fs.readFileSync(path.join(SRC, 'dimensions.txt'), 'utf8').split('\n').map(l => l.trim()).filter(Boolean);
+const ELEVATIONS_RAW = fs.readFileSync(path.join(SRC, 'elevations.txt'), 'utf8').split('\n').map(l => l.trim()).filter(Boolean);
 
+// churchofjesuschristtemples.org has since renamed these two (the original Provo Utah Temple became
+// "Provo Utah Rock Canyon Temple" once a second Provo temple was built nearby; "Gila Valley" dropped "The")
+const NAME_ALIASES = { 'provo utah': 'provo utah rock canyon', 'gila valley arizona': 'the gila valley arizona' };
 function fold(s) {
-  return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
+  const f = s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
     .replace(/[‘’ʼ']/g, '')   // apostrophes (Nuku'alofa)
     .replace(/\btemple\b/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+  return NAME_ALIASES[f] || f;
 }
 
 const coords = new Map();
 COORDS_RAW.forEach(line => {
   const [name, lat, lon] = line.split('|');
   coords.set(fold(name), { lat: parseFloat(lat), lon: parseFloat(lon) });
+});
+
+// Ordinance ("instruction") room counts: churchofjesuschristtemples.org, Temple Dimensions page (facts only, not its prose)
+const dimensions = new Map();
+DIMENSIONS_RAW.forEach(line => {
+  const [name, instructionRooms] = line.split('|');
+  dimensions.set(fold(name), { ordinanceRooms: instructionRooms === '-' ? null : parseInt(instructionRooms, 10) });
+});
+// Elevation above sea level: churchofjesuschristtemples.org, Temple Elevations page (facts only, not its prose)
+const elevations = new Map();
+ELEVATIONS_RAW.forEach(line => {
+  const [name, feet] = line.split('|');
+  elevations.set(fold(name), parseFloat(feet));
 });
 
 function slugify(name) {
@@ -63,11 +82,13 @@ function history(t) {
   return parts.join(' ');
 }
 
-const unmatched = [];
+const unmatched = [], unmatchedDim = [], unmatchedElev = [];
 const temples = DEDICATED.map((line, i) => {
   const [name, address, dedicated, dedicatedBy, floorArea, siteAcres, flag] = line.split('|');
   const c = coords.get(fold(name));
   if (!c) unmatched.push(name);
+  const dim = dimensions.get(fold(name)); if (!dim) unmatchedDim.push(name);
+  const elevFt = elevations.get(fold(name)); if (elevFt == null) unmatchedElev.push(name);
   return {
     slug: slugify(name),
     name,
@@ -80,6 +101,8 @@ const temples = DEDICATED.map((line, i) => {
     dedicatedBy: dedicatedBy || null,
     siteAcres: siteAcres ? parseFloat(siteAcres) : null,
     floorAreaSqFt: floorArea ? parseInt(floorArea, 10) : null,
+    ordinanceRooms: dim ? dim.ordinanceRooms : null,
+    elevationFt: elevFt != null && !isNaN(elevFt) ? elevFt : null,
     photo: null,
   };
 });
@@ -87,6 +110,8 @@ temples.forEach(t => { t.history = history(t); });
 
 console.log('Total dedicated temples:', temples.length);
 console.log('Unmatched coordinates (' + unmatched.length + '):', unmatched.join('; ') || '(none)');
+console.log('Unmatched dimensions/ordinance rooms (' + unmatchedDim.length + '):', unmatchedDim.join('; ') || '(none)');
+console.log('Unmatched elevations (' + unmatchedElev.length + '):', unmatchedElev.join('; ') || '(none)');
 
 // Reuse the Leaflet engine from church-map.json, but a WORLDWIDE land/lake/river dataset (unlike
 // church-map.json's, which is cropped to the Bible lands + Europe) -- temples exist everywhere,
@@ -97,7 +122,7 @@ const worldLand = JSON.parse(fs.readFileSync(path.join(__dirname, 'world-land.js
 const borders = JSON.parse(fs.readFileSync(path.join(__dirname, 'world-borders.json'), 'utf8'));
 const pack = {
   v: 1,
-  source: 'Dedication facts: Wikipedia "List of temples..." (CC BY-SA). Coordinates: Wikidata (CC0). Base map and boundaries: Natural Earth (public domain). Map engine: Leaflet (BSD-2-Clause).',
+  source: 'Dedication facts: Wikipedia "List of temples..." (CC BY-SA). Coordinates: Wikidata (CC0). Ordinance room counts and elevation: churchofjesuschristtemples.org statistics pages (facts only). Base map and boundaries: Natural Earth (public domain). Map engine: Leaflet (BSD-2-Clause).',
   temples,
   land: worldLand,
   borders: borders.borders,
@@ -120,7 +145,7 @@ const entry = {
   kind: 'temple-map',
   name: 'Interactive Map of Latter-day Temples',
   year: '',
-  license: 'Dedication facts: Wikipedia, "List of temples of the Church of Jesus Christ of Latter-day Saints" (CC BY-SA 4.0). Coordinates: Wikidata (CC0). Base map: Natural Earth (public domain). Map engine: Leaflet (BSD-2-Clause).',
+  license: 'Dedication facts: Wikipedia, "List of temples of the Church of Jesus Christ of Latter-day Saints" (CC BY-SA 4.0). Coordinates: Wikidata (CC0). Ordinance room counts and elevation: churchofjesuschristtemples.org statistics pages (facts only). Base map: Natural Earth (public domain). Map engine: Leaflet (BSD-2-Clause).',
   file: 'map/temples.json',
   bytes,
   sha256,
