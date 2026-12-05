@@ -88,13 +88,17 @@ temples.forEach(t => { t.history = history(t); });
 console.log('Total dedicated temples:', temples.length);
 console.log('Unmatched coordinates (' + unmatched.length + '):', unmatched.join('; ') || '(none)');
 
-// Reuse the Leaflet engine + land/lake/river vectors already in church-map.json
+// Reuse the Leaflet engine + land/lake/river vectors already in church-map.json, plus worldwide
+// country boundaries and US state/province boundaries (also Natural Earth, public domain; see build-borders.js)
 const churchMap = JSON.parse(fs.readFileSync(path.join(__dirname, 'church-map.json'), 'utf8'));
+const borders = JSON.parse(fs.readFileSync(path.join(__dirname, 'world-borders.json'), 'utf8'));
 const pack = {
   v: 1,
-  source: 'Dedication facts: Wikipedia "List of temples..." (CC BY-SA). Coordinates: Wikidata (CC0). Base map: Natural Earth (public domain). Map engine: Leaflet (BSD-2-Clause).',
+  source: 'Dedication facts: Wikipedia "List of temples..." (CC BY-SA). Coordinates: Wikidata (CC0). Base map and boundaries: Natural Earth (public domain). Map engine: Leaflet (BSD-2-Clause).',
   temples,
   land: churchMap.land,
+  borders: borders.borders,
+  usStateLines: borders.usStateLines,
   css: churchMap.css,
   js: churchMap.js,
 };
