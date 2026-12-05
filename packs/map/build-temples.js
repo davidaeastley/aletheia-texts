@@ -117,6 +117,11 @@ function loadRendering(slug) {
   if (!fs.existsSync(p)) return null;
   return 'data:image/jpeg;base64,' + fs.readFileSync(p).toString('base64');
 }
+function loadPhoto(slug) {
+  const p = path.join(SRC, 'photos', slug + '.jpg');
+  if (!fs.existsSync(p)) return null;
+  return 'data:image/jpeg;base64,' + fs.readFileSync(p).toString('base64');
+}
 
 const unmatched = [], unmatchedDim = [], unmatchedElev = [];
 const temples = DEDICATED.map((line, i) => {
@@ -127,8 +132,9 @@ const temples = DEDICATED.map((line, i) => {
   const elevFt = elevations.get(fold(name)); if (elevFt == null) unmatchedElev.push(name);
   const heightFt = heights.get(fold(name));
   const ex = extra.get(fold(name)) || {};
+  const slug = slugify(name);
   return {
-    slug: slugify(name),
+    slug,
     name,
     number: i + 1,
     status: statusOf(flag),
@@ -153,7 +159,7 @@ const temples = DEDICATED.map((line, i) => {
     heightFt: heightFt != null && !isNaN(heightFt) ? heightFt : null,
     ordinanceRooms: dim ? dim.ordinanceRooms : null,
     elevationFt: elevFt != null && !isNaN(elevFt) ? elevFt : null,
-    photo: null,
+    photo: loadPhoto(slug),
     rendering: null,
   };
 });
@@ -206,6 +212,7 @@ const dedicatedCount = temples.filter(t => t.status === 'dedicated' || t.status 
 console.log('Dedicated temples:', dedicatedCount);
 console.log('Undedicated temples:', undedicatedTemples.length, '(' + undedicatedTemples.filter(t => t.status === 'announced').length + ' announced, ' + undedicatedTemples.filter(t => t.status === 'under-construction').length + ' under construction)');
 console.log('With a rendering:', undedicatedTemples.filter(t => t.rendering).length + '/' + undedicatedTemples.length);
+console.log('With a photo:', temples.filter(t => t.status === 'dedicated' || t.status === 'under-renovation' || t.status === 'temporarily-closed').filter(t => t.photo).length + '/' + dedicatedCount);
 console.log('Total temples in pack:', temples.length);
 console.log('Unmatched coordinates (' + unmatched.length + '):', unmatched.join('; ') || '(none)');
 console.log('Unmatched dimensions/ordinance rooms (' + unmatchedDim.length + '):', unmatchedDim.join('; ') || '(none)');
@@ -221,7 +228,7 @@ const worldLand = JSON.parse(fs.readFileSync(path.join(__dirname, 'world-land.js
 const borders = JSON.parse(fs.readFileSync(path.join(__dirname, 'world-borders.json'), 'utf8'));
 const pack = {
   v: 1,
-  source: 'Dedication facts: Wikipedia "List of temples..." (CC BY-SA). Coordinates: Wikidata (CC0). Ordinance room counts, elevation, building height, announcement/groundbreaking/open-house/rededication dates, exterior finish and architectural features: churchofjesuschristtemples.org (facts only). Undedicated temples’ status, coordinates and dates: Wikipedia "List of temples..." (CC BY-SA). Geocoding and addresses: OpenStreetMap Nominatim, © OpenStreetMap contributors (ODbL). Undedicated-temple renderings: churchofjesuschrist.org, under its published media-use terms (never a photo; always labelled as a rendering). Base map and boundaries: Natural Earth (public domain). Map engine: Leaflet (BSD-2-Clause).',
+  source: 'Dedication facts: Wikipedia "List of temples..." (CC BY-SA). Coordinates: Wikidata (CC0). Ordinance room counts, elevation, building height, announcement/groundbreaking/open-house/rededication dates, exterior finish and architectural features: churchofjesuschristtemples.org (facts only). Undedicated temples’ status, coordinates and dates: Wikipedia "List of temples..." (CC BY-SA). Geocoding and addresses: OpenStreetMap Nominatim, © OpenStreetMap contributors (ODbL). Undedicated-temple renderings and dedicated-temple photos: churchofjesuschrist.org, under its published media-use terms (a rendering is never a photo, and is always labelled as such). Base map and boundaries: Natural Earth (public domain). Map engine: Leaflet (BSD-2-Clause).',
   temples,
   land: worldLand,
   borders: borders.borders,
@@ -244,7 +251,7 @@ const entry = {
   kind: 'temple-map',
   name: 'Interactive Map of Latter-day Temples',
   year: '',
-  license: 'Dedication facts: Wikipedia, "List of temples of the Church of Jesus Christ of Latter-day Saints" (CC BY-SA 4.0). Coordinates: Wikidata (CC0). Ordinance room counts, elevation, building height, announcement/groundbreaking/open-house/rededication dates, exterior finish and architectural features: churchofjesuschristtemples.org (facts only). Undedicated temples’ status, coordinates and dates: Wikipedia (CC BY-SA 4.0). Geocoding and addresses: OpenStreetMap Nominatim, © OpenStreetMap contributors (ODbL). Undedicated-temple renderings: churchofjesuschrist.org, under its published media-use terms. Base map: Natural Earth (public domain). Map engine: Leaflet (BSD-2-Clause).',
+  license: 'Dedication facts: Wikipedia, "List of temples of the Church of Jesus Christ of Latter-day Saints" (CC BY-SA 4.0). Coordinates: Wikidata (CC0). Ordinance room counts, elevation, building height, announcement/groundbreaking/open-house/rededication dates, exterior finish and architectural features: churchofjesuschristtemples.org (facts only). Undedicated temples’ status, coordinates and dates: Wikipedia (CC BY-SA 4.0). Geocoding and addresses: OpenStreetMap Nominatim, © OpenStreetMap contributors (ODbL). Undedicated-temple renderings and dedicated-temple photos: churchofjesuschrist.org, under its published media-use terms. Base map: Natural Earth (public domain). Map engine: Leaflet (BSD-2-Clause).',
   file: 'map/temples.json',
   bytes,
   sha256,

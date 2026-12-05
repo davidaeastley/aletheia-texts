@@ -1,0 +1,1157 @@
+[
+ {
+  "name": "St. George Utah Temple",
+  "error": "page HTTP 404",
+  "url": "https://www.churchofjesuschrist.org/temples/details/st-george-utah-temple?lang=eng"
+ },
+ {
+  "name": "Logan Utah Temple",
+  "slug": "logan-utah",
+  "bytes": 129859
+ },
+ {
+  "name": "Manti Utah Temple",
+  "slug": "manti-utah",
+  "bytes": 103167
+ },
+ {
+  "name": "Salt Lake Temple",
+  "slug": "salt-lake",
+  "bytes": 93168
+ },
+ {
+  "name": "Laie Hawaii Temple",
+  "slug": "laie-hawaii",
+  "bytes": 97679
+ },
+ {
+  "name": "Cardston Alberta Temple",
+  "slug": "cardston-alberta",
+  "bytes": 87018
+ },
+ {
+  "name": "Mesa Arizona Temple",
+  "slug": "mesa-arizona",
+  "bytes": 130990
+ },
+ {
+  "name": "Idaho Falls Idaho Temple",
+  "slug": "idaho-falls-idaho",
+  "bytes": 86055
+ },
+ {
+  "name": "Bern Switzerland Temple",
+  "slug": "bern-switzerland",
+  "bytes": 86714
+ },
+ {
+  "name": "Los Angeles California Temple",
+  "slug": "los-angeles-california",
+  "bytes": 53124
+ },
+ {
+  "name": "Hamilton New Zealand Temple",
+  "slug": "hamilton-new-zealand",
+  "bytes": 62283
+ },
+ {
+  "name": "London England Temple",
+  "slug": "london-england",
+  "bytes": 121519
+ },
+ {
+  "name": "Oakland California Temple",
+  "slug": "oakland-california",
+  "bytes": 99061
+ },
+ {
+  "name": "Ogden Utah Temple",
+  "slug": "ogden-utah",
+  "bytes": 75821
+ },
+ {
+  "name": "Provo Utah Temple",
+  "slug": "provo-utah",
+  "bytes": 141240
+ },
+ {
+  "name": "Washington D.C. Temple",
+  "error": "page HTTP 404",
+  "url": "https://www.churchofjesuschrist.org/temples/details/washington-dc-temple?lang=eng"
+ },
+ {
+  "name": "São Paulo Brazil Temple",
+  "slug": "sao-paulo-brazil",
+  "bytes": 74724
+ },
+ {
+  "name": "Tokyo Japan Temple",
+  "slug": "tokyo-japan",
+  "bytes": 199090
+ },
+ {
+  "name": "Seattle Washington Temple",
+  "slug": "seattle-washington",
+  "bytes": 69649
+ },
+ {
+  "name": "Jordan River Utah Temple",
+  "slug": "jordan-river-utah",
+  "bytes": 95705
+ },
+ {
+  "name": "Atlanta Georgia Temple",
+  "slug": "atlanta-georgia",
+  "bytes": 70983
+ },
+ {
+  "name": "Apia Samoa Temple",
+  "slug": "apia-samoa",
+  "bytes": 53455
+ },
+ {
+  "name": "Nuku'alofa Tonga Temple",
+  "error": "page HTTP 404",
+  "url": "https://www.churchofjesuschrist.org/temples/details/nukualofa-tonga-temple?lang=eng"
+ },
+ {
+  "name": "Santiago Chile Temple",
+  "slug": "santiago-chile",
+  "bytes": 55690
+ },
+ {
+  "name": "Papeete Tahiti Temple",
+  "slug": "papeete-tahiti",
+  "bytes": 98674
+ },
+ {
+  "name": "Mexico City Mexico Temple",
+  "slug": "mexico-city-mexico",
+  "bytes": 76269
+ },
+ {
+  "name": "Boise Idaho Temple",
+  "slug": "boise-idaho",
+  "bytes": 54000
+ },
+ {
+  "name": "Sydney Australia Temple",
+  "slug": "sydney-australia",
+  "bytes": 73485
+ },
+ {
+  "name": "Manila Philippines Temple",
+  "slug": "manila-philippines",
+  "bytes": 67081
+ },
+ {
+  "name": "Dallas Texas Temple",
+  "slug": "dallas-texas",
+  "bytes": 94116
+ },
+ {
+  "name": "Taipei Taiwan Temple",
+  "slug": "taipei-taiwan",
+  "bytes": 55919
+ },
+ {
+  "name": "Guatemala City Guatemala Temple",
+  "slug": "guatemala-city-guatemala",
+  "bytes": 65003
+ },
+ {
+  "name": "Freiberg Germany Temple",
+  "slug": "freiberg-germany",
+  "bytes": 60383
+ },
+ {
+  "name": "Stockholm Sweden Temple",
+  "slug": "stockholm-sweden",
+  "bytes": 127580
+ },
+ {
+  "name": "Chicago Illinois Temple",
+  "slug": "chicago-illinois",
+  "bytes": 92818
+ },
+ {
+  "name": "Johannesburg South Africa Temple",
+  "slug": "johannesburg-south-africa",
+  "bytes": 98231
+ },
+ {
+  "name": "Seoul Korea Temple",
+  "slug": "seoul-korea",
+  "bytes": 105148
+ },
+ {
+  "name": "Lima Peru Temple",
+  "slug": "lima-peru",
+  "bytes": 112824
+ },
+ {
+  "name": "Buenos Aires Argentina Temple",
+  "slug": "buenos-aires-argentina",
+  "bytes": 85635
+ },
+ {
+  "name": "Denver Colorado Temple",
+  "slug": "denver-colorado",
+  "bytes": 72765
+ },
+ {
+  "name": "Frankfurt Germany Temple",
+  "slug": "frankfurt-germany",
+  "bytes": 80090
+ },
+ {
+  "name": "Portland Oregon Temple",
+  "slug": "portland-oregon",
+  "bytes": 96139
+ },
+ {
+  "name": "Las Vegas Nevada Temple",
+  "slug": "las-vegas-nevada",
+  "bytes": 77381
+ },
+ {
+  "name": "Toronto Ontario Temple",
+  "slug": "toronto-ontario",
+  "bytes": 63102
+ },
+ {
+  "name": "San Diego California Temple",
+  "slug": "san-diego-california",
+  "bytes": 62580
+ },
+ {
+  "name": "Orlando Florida Temple",
+  "slug": "orlando-florida",
+  "bytes": 84042
+ },
+ {
+  "name": "Bountiful Utah Temple",
+  "slug": "bountiful-utah",
+  "bytes": 85115
+ },
+ {
+  "name": "Hong Kong China Temple",
+  "slug": "hong-kong-china",
+  "bytes": 188359
+ },
+ {
+  "name": "Mount Timpanogos Utah Temple",
+  "slug": "mount-timpanogos-utah",
+  "bytes": 84135
+ },
+ {
+  "name": "St. Louis Missouri Temple",
+  "error": "page HTTP 404",
+  "url": "https://www.churchofjesuschrist.org/temples/details/st-louis-missouri-temple?lang=eng"
+ },
+ {
+  "name": "Vernal Utah Temple",
+  "slug": "vernal-utah",
+  "bytes": 89128
+ },
+ {
+  "name": "Preston England Temple",
+  "slug": "preston-england",
+  "bytes": 77041
+ },
+ {
+  "name": "Monticello Utah Temple",
+  "slug": "monticello-utah",
+  "bytes": 102463
+ },
+ {
+  "name": "Anchorage Alaska Temple",
+  "slug": "anchorage-alaska",
+  "bytes": 105415
+ },
+ {
+  "name": "Colonia Juárez Chihuahua Mexico Temple",
+  "slug": "colonia-juarez-chihuahua-mexico",
+  "bytes": 74431
+ },
+ {
+  "name": "Madrid Spain Temple",
+  "slug": "madrid-spain",
+  "bytes": 65588
+ },
+ {
+  "name": "Bogotá Colombia Temple",
+  "slug": "bogota-colombia",
+  "bytes": 74656
+ },
+ {
+  "name": "Guayaquil Ecuador Temple",
+  "slug": "guayaquil-ecuador",
+  "bytes": 102566
+ },
+ {
+  "name": "Spokane Washington Temple",
+  "slug": "spokane-washington",
+  "bytes": 88173
+ },
+ {
+  "name": "Columbus Ohio Temple",
+  "slug": "columbus-ohio",
+  "bytes": 63464
+ },
+ {
+  "name": "Bismarck North Dakota Temple",
+  "slug": "bismarck-north-dakota",
+  "bytes": 104234
+ },
+ {
+  "name": "Columbia South Carolina Temple",
+  "slug": "columbia-south-carolina",
+  "bytes": 104553
+ },
+ {
+  "name": "Detroit Michigan Temple",
+  "slug": "detroit-michigan",
+  "bytes": 100835
+ },
+ {
+  "name": "Halifax Nova Scotia Temple",
+  "slug": "halifax-nova-scotia",
+  "bytes": 69829
+ },
+ {
+  "name": "Regina Saskatchewan Temple",
+  "slug": "regina-saskatchewan",
+  "bytes": 85166
+ },
+ {
+  "name": "Billings Montana Temple",
+  "slug": "billings-montana",
+  "bytes": 115916
+ },
+ {
+  "name": "Edmonton Alberta Temple",
+  "slug": "edmonton-alberta",
+  "bytes": 75986
+ },
+ {
+  "name": "Raleigh North Carolina Temple",
+  "slug": "raleigh-north-carolina",
+  "bytes": 95779
+ },
+ {
+  "name": "St. Paul Minnesota Temple",
+  "error": "page HTTP 404",
+  "url": "https://www.churchofjesuschrist.org/temples/details/st-paul-minnesota-temple?lang=eng"
+ },
+ {
+  "name": "Kona Hawaii Temple",
+  "slug": "kona-hawaii",
+  "bytes": 92534
+ },
+ {
+  "name": "Ciudad Juárez Mexico Temple",
+  "slug": "ciudad-juarez-mexico",
+  "bytes": 80522
+ },
+ {
+  "name": "Hermosillo Sonora Mexico Temple",
+  "slug": "hermosillo-sonora-mexico",
+  "bytes": 62915
+ },
+ {
+  "name": "Albuquerque New Mexico Temple",
+  "slug": "albuquerque-new-mexico",
+  "bytes": 100537
+ },
+ {
+  "name": "Oaxaca Mexico Temple",
+  "slug": "oaxaca-mexico",
+  "bytes": 78028
+ },
+ {
+  "name": "Tuxtla Gutiérrez Mexico Temple",
+  "slug": "tuxtla-gutierrez-mexico",
+  "bytes": 83491
+ },
+ {
+  "name": "Louisville Kentucky Temple",
+  "slug": "louisville-kentucky",
+  "bytes": 76631
+ },
+ {
+  "name": "Palmyra New York Temple",
+  "slug": "palmyra-new-york",
+  "bytes": 86275
+ },
+ {
+  "name": "Fresno California Temple",
+  "slug": "fresno-california",
+  "bytes": 53748
+ },
+ {
+  "name": "Medford Oregon Temple",
+  "slug": "medford-oregon",
+  "bytes": 86335
+ },
+ {
+  "name": "Memphis Tennessee Temple",
+  "slug": "memphis-tennessee",
+  "bytes": 74855
+ },
+ {
+  "name": "Reno Nevada Temple",
+  "slug": "reno-nevada",
+  "bytes": 86219
+ },
+ {
+  "name": "Cochabamba Bolivia Temple",
+  "slug": "cochabamba-bolivia",
+  "bytes": 84146
+ },
+ {
+  "name": "Tampico Mexico Temple",
+  "slug": "tampico-mexico",
+  "bytes": 67797
+ },
+ {
+  "name": "Nashville Tennessee Temple",
+  "slug": "nashville-tennessee",
+  "bytes": 75291
+ },
+ {
+  "name": "Villahermosa Mexico Temple",
+  "slug": "villahermosa-mexico",
+  "bytes": 138584
+ },
+ {
+  "name": "Montreal Quebec Temple",
+  "slug": "montreal-quebec",
+  "bytes": 115449
+ },
+ {
+  "name": "San José Costa Rica Temple",
+  "slug": "san-jose-costa-rica",
+  "bytes": 108630
+ },
+ {
+  "name": "Fukuoka Japan Temple",
+  "slug": "fukuoka-japan",
+  "bytes": 86531
+ },
+ {
+  "name": "Adelaide Australia Temple",
+  "slug": "adelaide-australia",
+  "bytes": 78135
+ },
+ {
+  "name": "Melbourne Australia Temple",
+  "slug": "melbourne-australia",
+  "bytes": 86548
+ },
+ {
+  "name": "Suva Fiji Temple",
+  "slug": "suva-fiji",
+  "bytes": 69211
+ },
+ {
+  "name": "Mérida Mexico Temple",
+  "slug": "merida-mexico",
+  "bytes": 115419
+ },
+ {
+  "name": "Veracruz Mexico Temple",
+  "slug": "veracruz-mexico",
+  "bytes": 64668
+ },
+ {
+  "name": "Baton Rouge Louisiana Temple",
+  "slug": "baton-rouge-louisiana",
+  "bytes": 74021
+ },
+ {
+  "name": "Oklahoma City Oklahoma Temple",
+  "slug": "oklahoma-city-oklahoma",
+  "bytes": 77671
+ },
+ {
+  "name": "Caracas Venezuela Temple",
+  "slug": "caracas-venezuela",
+  "bytes": 119054
+ },
+ {
+  "name": "Houston Texas Temple",
+  "slug": "houston-texas",
+  "bytes": 127111
+ },
+ {
+  "name": "Birmingham Alabama Temple",
+  "slug": "birmingham-alabama",
+  "bytes": 53654
+ },
+ {
+  "name": "Santo Domingo Dominican Republic Temple",
+  "slug": "santo-domingo-dominican-republic",
+  "bytes": 98161
+ },
+ {
+  "name": "Boston Massachusetts Temple",
+  "slug": "boston-massachusetts",
+  "bytes": 66436
+ },
+ {
+  "name": "Recife Brazil Temple",
+  "slug": "recife-brazil",
+  "bytes": 96292
+ },
+ {
+  "name": "Porto Alegre Brazil Temple",
+  "slug": "porto-alegre-brazil",
+  "bytes": 132148
+ },
+ {
+  "name": "Montevideo Uruguay Temple",
+  "slug": "montevideo-uruguay",
+  "bytes": 91097
+ },
+ {
+  "name": "Winter Quarters Nebraska Temple",
+  "slug": "winter-quarters-nebraska",
+  "bytes": 114657
+ },
+ {
+  "name": "Guadalajara Mexico Temple",
+  "slug": "guadalajara-mexico",
+  "bytes": 102308
+ },
+ {
+  "name": "Perth Australia Temple",
+  "slug": "perth-australia",
+  "bytes": 74061
+ },
+ {
+  "name": "Columbia River Washington Temple",
+  "slug": "columbia-river-washington",
+  "bytes": 128422
+ },
+ {
+  "name": "Snowflake Arizona Temple",
+  "slug": "snowflake-arizona",
+  "bytes": 101783
+ },
+ {
+  "name": "Lubbock Texas Temple",
+  "slug": "lubbock-texas",
+  "bytes": 78351
+ },
+ {
+  "name": "Monterrey Mexico Temple",
+  "slug": "monterrey-mexico",
+  "bytes": 107581
+ },
+ {
+  "name": "Campinas Brazil Temple",
+  "slug": "campinas-brazil",
+  "bytes": 55552
+ },
+ {
+  "name": "Asunción Paraguay Temple",
+  "slug": "asuncion-paraguay",
+  "bytes": 99989
+ },
+ {
+  "name": "Nauvoo Illinois Temple",
+  "slug": "nauvoo-illinois",
+  "bytes": 99779
+ },
+ {
+  "name": "The Hague Netherlands Temple",
+  "slug": "the-hague-netherlands",
+  "bytes": 155162
+ },
+ {
+  "name": "Brisbane Australia Temple",
+  "slug": "brisbane-australia",
+  "bytes": 71045
+ },
+ {
+  "name": "Redlands California Temple",
+  "slug": "redlands-california",
+  "bytes": 69614
+ },
+ {
+  "name": "Accra Ghana Temple",
+  "slug": "accra-ghana",
+  "bytes": 54311
+ },
+ {
+  "name": "Copenhagen Denmark Temple",
+  "slug": "copenhagen-denmark",
+  "bytes": 127100
+ },
+ {
+  "name": "Manhattan New York Temple",
+  "slug": "manhattan-new-york",
+  "bytes": 152310
+ },
+ {
+  "name": "San Antonio Texas Temple",
+  "slug": "san-antonio-texas",
+  "bytes": 79524
+ },
+ {
+  "name": "Aba Nigeria Temple",
+  "slug": "aba-nigeria",
+  "bytes": 61208
+ },
+ {
+  "name": "Newport Beach California Temple",
+  "slug": "newport-beach-california",
+  "bytes": 87535
+ },
+ {
+  "name": "Sacramento California Temple",
+  "slug": "sacramento-california",
+  "bytes": 79394
+ },
+ {
+  "name": "Helsinki Finland Temple",
+  "slug": "helsinki-finland",
+  "bytes": 66042
+ },
+ {
+  "name": "Rexburg Idaho Temple",
+  "slug": "rexburg-idaho",
+  "bytes": 63600
+ },
+ {
+  "name": "Curitiba Brazil Temple",
+  "slug": "curitiba-brazil",
+  "bytes": 98107
+ },
+ {
+  "name": "Panama City Panama Temple",
+  "slug": "panama-city-panama",
+  "bytes": 75852
+ },
+ {
+  "name": "Twin Falls Idaho Temple",
+  "slug": "twin-falls-idaho",
+  "bytes": 111366
+ },
+ {
+  "name": "Draper Utah Temple",
+  "slug": "draper-utah",
+  "bytes": 85621
+ },
+ {
+  "name": "Oquirrh Mountain Utah Temple",
+  "slug": "oquirrh-mountain-utah",
+  "bytes": 138525
+ },
+ {
+  "name": "Vancouver British Columbia Temple",
+  "slug": "vancouver-british-columbia",
+  "bytes": 65701
+ },
+ {
+  "name": "Gila Valley Arizona Temple",
+  "slug": "gila-valley-arizona",
+  "bytes": 84359
+ },
+ {
+  "name": "Cebu City Philippines Temple",
+  "slug": "cebu-city-philippines",
+  "bytes": 93097
+ },
+ {
+  "name": "Kyiv Ukraine Temple",
+  "slug": "kyiv-ukraine",
+  "bytes": 154576
+ },
+ {
+  "name": "San Salvador El Salvador Temple",
+  "slug": "san-salvador-el-salvador",
+  "bytes": 85547
+ },
+ {
+  "name": "Quetzaltenango Guatemala Temple",
+  "slug": "quetzaltenango-guatemala",
+  "bytes": 62556
+ },
+ {
+  "name": "Kansas City Missouri Temple",
+  "slug": "kansas-city-missouri",
+  "bytes": 52192
+ },
+ {
+  "name": "Manaus Brazil Temple",
+  "slug": "manaus-brazil",
+  "bytes": 68551
+ },
+ {
+  "name": "Brigham City Utah Temple",
+  "slug": "brigham-city-utah",
+  "bytes": 65591
+ },
+ {
+  "name": "Calgary Alberta Temple",
+  "slug": "calgary-alberta",
+  "bytes": 70669
+ },
+ {
+  "name": "Tegucigalpa Honduras Temple",
+  "slug": "tegucigalpa-honduras",
+  "bytes": 72311
+ },
+ {
+  "name": "Gilbert Arizona Temple",
+  "slug": "gilbert-arizona",
+  "bytes": 76056
+ },
+ {
+  "name": "Fort Lauderdale Florida Temple",
+  "slug": "fort-lauderdale-florida",
+  "bytes": 63045
+ },
+ {
+  "name": "Phoenix Arizona Temple",
+  "slug": "phoenix-arizona",
+  "bytes": 56305
+ },
+ {
+  "name": "Córdoba Argentina Temple",
+  "slug": "cordoba-argentina",
+  "bytes": 85199
+ },
+ {
+  "name": "Payson Utah Temple",
+  "slug": "payson-utah",
+  "bytes": 124678
+ },
+ {
+  "name": "Trujillo Peru Temple",
+  "slug": "trujillo-peru",
+  "bytes": 63134
+ },
+ {
+  "name": "Indianapolis Indiana Temple",
+  "slug": "indianapolis-indiana",
+  "bytes": 50481
+ },
+ {
+  "name": "Tijuana Mexico Temple",
+  "slug": "tijuana-mexico",
+  "bytes": 106114
+ },
+ {
+  "name": "Provo City Center Temple",
+  "slug": "provo-city-center",
+  "bytes": 88732
+ },
+ {
+  "name": "Sapporo Japan Temple",
+  "slug": "sapporo-japan",
+  "bytes": 71745
+ },
+ {
+  "name": "Philadelphia Pennsylvania Temple",
+  "slug": "philadelphia-pennsylvania",
+  "bytes": 66520
+ },
+ {
+  "name": "Fort Collins Colorado Temple",
+  "slug": "fort-collins-colorado",
+  "bytes": 86296
+ },
+ {
+  "name": "Star Valley Wyoming Temple",
+  "slug": "star-valley-wyoming",
+  "bytes": 68327
+ },
+ {
+  "name": "Hartford Connecticut Temple",
+  "slug": "hartford-connecticut",
+  "bytes": 82881
+ },
+ {
+  "name": "Paris France Temple",
+  "slug": "paris-france",
+  "bytes": 59268
+ },
+ {
+  "name": "Tucson Arizona Temple",
+  "slug": "tucson-arizona",
+  "bytes": 77637
+ },
+ {
+  "name": "Meridian Idaho Temple",
+  "slug": "meridian-idaho",
+  "bytes": 98364
+ },
+ {
+  "name": "Cedar City Utah Temple",
+  "slug": "cedar-city-utah",
+  "bytes": 56255
+ },
+ {
+  "name": "Concepción Chile Temple",
+  "slug": "concepcion-chile",
+  "bytes": 113516
+ },
+ {
+  "name": "Barranquilla Colombia Temple",
+  "slug": "barranquilla-colombia",
+  "bytes": 117443
+ },
+ {
+  "name": "Rome Italy Temple",
+  "slug": "rome-italy",
+  "bytes": 78019
+ },
+ {
+  "name": "Kinshasa Democratic Republic of the Congo Temple",
+  "slug": "kinshasa-democratic-republic-of-the-congo",
+  "bytes": 69710
+ },
+ {
+  "name": "Fortaleza Brazil Temple",
+  "slug": "fortaleza-brazil",
+  "bytes": 93248
+ },
+ {
+  "name": "Port-au-Prince Haiti Temple",
+  "slug": "port-au-prince-haiti",
+  "bytes": 74919
+ },
+ {
+  "name": "Lisbon Portugal Temple",
+  "slug": "lisbon-portugal",
+  "bytes": 103173
+ },
+ {
+  "name": "Arequipa Peru Temple",
+  "slug": "arequipa-peru",
+  "bytes": 74037
+ },
+ {
+  "name": "Durban South Africa Temple",
+  "slug": "durban-south-africa",
+  "bytes": 87062
+ },
+ {
+  "name": "Winnipeg Manitoba Temple",
+  "slug": "winnipeg-manitoba",
+  "bytes": 58643
+ },
+ {
+  "name": "Pocatello Idaho Temple",
+  "slug": "pocatello-idaho",
+  "bytes": 64379
+ },
+ {
+  "name": "Rio de Janeiro Brazil Temple",
+  "slug": "rio-de-janeiro-brazil",
+  "bytes": 108958
+ },
+ {
+  "name": "Yigo Guam Temple",
+  "slug": "yigo-guam",
+  "bytes": 83728
+ },
+ {
+  "name": "Praia Cape Verde Temple",
+  "slug": "praia-cape-verde",
+  "bytes": 64490
+ },
+ {
+  "name": "Belém Brazil Temple",
+  "slug": "belem-brazil",
+  "bytes": 102669
+ },
+ {
+  "name": "Quito Ecuador Temple",
+  "slug": "quito-ecuador",
+  "bytes": 80367
+ },
+ {
+  "name": "San Juan Puerto Rico Temple",
+  "slug": "san-juan-puerto-rico",
+  "bytes": 104514
+ },
+ {
+  "name": "Richmond Virginia Temple",
+  "slug": "richmond-virginia",
+  "bytes": 70611
+ },
+ {
+  "name": "Helena Montana Temple",
+  "slug": "helena-montana",
+  "bytes": 62158
+ },
+ {
+  "name": "Saratoga Springs Utah Temple",
+  "slug": "saratoga-springs-utah",
+  "bytes": 56971
+ },
+ {
+  "name": "Brasília Brazil Temple",
+  "slug": "brasilia-brazil",
+  "bytes": 103831
+ },
+ {
+  "name": "Bentonville Arkansas Temple",
+  "slug": "bentonville-arkansas",
+  "bytes": 53484
+ },
+ {
+  "name": "Moses Lake Washington Temple",
+  "slug": "moses-lake-washington",
+  "bytes": 71370
+ },
+ {
+  "name": "McAllen Texas Temple",
+  "slug": "mcallen-texas",
+  "bytes": 78417
+ },
+ {
+  "name": "Feather River California Temple",
+  "slug": "feather-river-california",
+  "bytes": 76974
+ },
+ {
+  "name": "Bangkok Thailand Temple",
+  "slug": "bangkok-thailand",
+  "bytes": 128150
+ },
+ {
+  "name": "Okinawa Japan Temple",
+  "slug": "okinawa-japan",
+  "bytes": 127676
+ },
+ {
+  "name": "Lima Peru Los Olivos Temple",
+  "slug": "lima-peru-los-olivos",
+  "bytes": 93815
+ },
+ {
+  "name": "Orem Utah Temple",
+  "slug": "orem-utah",
+  "bytes": 106283
+ },
+ {
+  "name": "Red Cliffs Utah Temple",
+  "slug": "red-cliffs-utah",
+  "bytes": 62724
+ },
+ {
+  "name": "Urdaneta Philippines Temple",
+  "slug": "urdaneta-philippines",
+  "bytes": 72479
+ },
+ {
+  "name": "Puebla Mexico Temple",
+  "slug": "puebla-mexico",
+  "bytes": 85311
+ },
+ {
+  "name": "Taylorsville Utah Temple",
+  "slug": "taylorsville-utah",
+  "bytes": 71294
+ },
+ {
+  "name": "Cobán Guatemala Temple",
+  "slug": "coban-guatemala",
+  "bytes": 94887
+ },
+ {
+  "name": "Salta Argentina Temple",
+  "slug": "salta-argentina",
+  "bytes": 103406
+ },
+ {
+  "name": "Layton Utah Temple",
+  "slug": "layton-utah",
+  "bytes": 77200
+ },
+ {
+  "name": "Pittsburgh Pennsylvania Temple",
+  "slug": "pittsburgh-pennsylvania",
+  "bytes": 64206
+ },
+ {
+  "name": "Mendoza Argentina Temple",
+  "slug": "mendoza-argentina",
+  "bytes": 103530
+ },
+ {
+  "name": "San Pedro Sula Honduras Temple",
+  "slug": "san-pedro-sula-honduras",
+  "bytes": 74835
+ },
+ {
+  "name": "Salvador Brazil Temple",
+  "slug": "salvador-brazil",
+  "bytes": 77875
+ },
+ {
+  "name": "Deseret Peak Utah Temple",
+  "slug": "deseret-peak-utah",
+  "bytes": 69447
+ },
+ {
+  "name": "Casper Wyoming Temple",
+  "slug": "casper-wyoming",
+  "bytes": 56474
+ },
+ {
+  "name": "Tallahassee Florida Temple",
+  "slug": "tallahassee-florida",
+  "bytes": 73140
+ },
+ {
+  "name": "Auckland New Zealand Temple",
+  "slug": "auckland-new-zealand",
+  "bytes": 61780
+ },
+ {
+  "name": "Nairobi Kenya Temple",
+  "slug": "nairobi-kenya",
+  "bytes": 76416
+ },
+ {
+  "name": "Abidjan Ivory Coast Temple",
+  "slug": "abidjan-ivory-coast",
+  "bytes": 69700
+ },
+ {
+  "name": "Syracuse Utah Temple",
+  "slug": "syracuse-utah",
+  "bytes": 115793
+ },
+ {
+  "name": "Antofagasta Chile Temple",
+  "slug": "antofagasta-chile",
+  "bytes": 83812
+ },
+ {
+  "name": "Farmington New Mexico Temple",
+  "slug": "farmington-new-mexico",
+  "bytes": 62826
+ },
+ {
+  "name": "Elko Nevada Temple",
+  "slug": "elko-nevada",
+  "bytes": 71191
+ },
+ {
+  "name": "Grand Junction Colorado Temple",
+  "slug": "grand-junction-colorado",
+  "bytes": 64533
+ },
+ {
+  "name": "Bahía Blanca Argentina Temple",
+  "slug": "bahia-blanca-argentina",
+  "bytes": 69576
+ },
+ {
+  "name": "Burley Idaho Temple",
+  "slug": "burley-idaho",
+  "bytes": 69305
+ },
+ {
+  "name": "Alabang Philippines Temple",
+  "slug": "alabang-philippines",
+  "bytes": 111683
+ },
+ {
+  "name": "Harare Zimbabwe Temple",
+  "slug": "harare-zimbabwe",
+  "bytes": 94787
+ },
+ {
+  "name": "Davao Philippines Temple",
+  "slug": "davao-philippines",
+  "bytes": 96425
+ },
+ {
+  "name": "Lindon Utah Temple",
+  "slug": "lindon-utah",
+  "bytes": 65906
+ },
+ {
+  "name": "Bacolod Philippines Temple",
+  "slug": "bacolod-philippines",
+  "bytes": 74945
+ },
+ {
+  "name": "Yorba Linda California Temple",
+  "slug": "yorba-linda-california",
+  "bytes": 84277
+ },
+ {
+  "name": "Willamette Valley Oregon Temple",
+  "slug": "willamette-valley-oregon",
+  "bytes": 60459
+ },
+ {
+  "name": "Belo Horizonte Brazil Temple",
+  "slug": "belo-horizonte-brazil",
+  "bytes": 110800
+ },
+ {
+  "name": "Cleveland Ohio Temple",
+  "slug": "cleveland-ohio",
+  "bytes": 75335
+ },
+ {
+  "name": "Phnom Penh Cambodia Temple",
+  "slug": "phnom-penh-cambodia",
+  "bytes": 80968
+ },
+ {
+  "name": "Ephraim Utah Temple",
+  "slug": "ephraim-utah",
+  "bytes": 80610
+ },
+ {
+  "name": "Miraflores Guatemala City Guatemala Temple",
+  "slug": "miraflores-guatemala-city-guatemala",
+  "bytes": 90325
+ },
+ {
+  "name": "Montpelier Idaho Temple",
+  "slug": "montpelier-idaho",
+  "bytes": 118157
+ },
+ {
+  "name": "Managua Nicaragua Temple",
+  "slug": "managua-nicaragua",
+  "bytes": 102731
+ },
+ {
+  "name": "Cody Wyoming Temple",
+  "slug": "cody-wyoming",
+  "bytes": 96286
+ },
+ {
+  "name": "San Luis Potosí Mexico Temple",
+  "slug": "san-luis-potosi-mexico",
+  "bytes": 95230
+ },
+ {
+  "name": "Wichita Kansas Temple",
+  "slug": "wichita-kansas",
+  "bytes": 83483
+ },
+ {
+  "name": "Modesto California Temple",
+  "slug": "modesto-california",
+  "bytes": 115686
+ },
+ {
+  "name": "Torreón Mexico Temple",
+  "slug": "torreon-mexico",
+  "bytes": 57461
+ }
+]
