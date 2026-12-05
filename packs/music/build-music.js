@@ -17,6 +17,15 @@ const ENGLISH = read('english.txt');
 const GUIDE_LANGUAGES = read('guide-languages.txt');
 const OTHER_LANGUAGES = read('other-languages.txt');
 
+// An original essay (never copied from any source -- see music-source/history-essay.txt),
+// split into its paragraphs and its trailing "Sources:" citation line.
+const HISTORY_RAW = fs.readFileSync(path.join(SRC, 'history-essay.txt'), 'utf8').trim();
+const [HISTORY_BODY, HISTORY_SOURCES] = (() => {
+  const i = HISTORY_RAW.indexOf('Sources:');
+  return [HISTORY_RAW.slice(0, i).trim(), HISTORY_RAW.slice(i + 'Sources:'.length).trim()];
+})();
+const historyParagraphs = HISTORY_BODY.split(/\n\s*\n/).map(p => p.trim()).filter(Boolean);
+
 // Category (as compiled in the spreadsheet) -> which of the 6 subpages a collection belongs to.
 // "Other LDS movement" always goes to subpage 5, regardless of which sheet/language it came from.
 function subpageOf(category) {
@@ -68,6 +77,7 @@ const pack = {
   v: 1,
   source: 'Compiled from the user’s own research: the Church History Library’s Hymns Research Guide (history.churchofjesuschrist.org), the 1985 Ensign article "Latter-day Saint Hymnbooks, Then and Now", Wikipedia, HymnWiki, Hymnary.org and SingPraises.net (singpraises.net), with the underlying list facts cross-checked by the user. Facts only -- not copied prose from any source.',
   collections,
+  history: { paragraphs: historyParagraphs, sources: HISTORY_SOURCES },
 };
 const outPath = path.join(__dirname, 'music-index.json');
 const json = JSON.stringify(pack);
