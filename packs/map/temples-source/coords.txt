@@ -1,0 +1,231 @@
+Dallas Texas Temple|32.9143|-96.7966
+Detroit Michigan Temple|42.5663|-83.23
+St. Louis Missouri Temple|38.6397|-90.4647
+Vernal Utah Temple|40.4532|-109.537
+Asunción Paraguay Temple|-25.287916|-57.602869
+Cardston Alberta Temple|49.1978|-113.309
+Freiberg Germany Temple|50.9222|13.3222
+Apia Samoa Temple|-13.83834444|-171.78358611
+Frankfurt Germany Temple|50.2583|8.64111
+Bern Switzerland Temple|47.0019|7.45806
+Taipei Taiwan Temple|25.0314|121.528
+Seoul Korea Temple|37.558957|126.931301
+Idaho Falls Idaho Temple|43.4998|-112.041
+Boise Idaho Temple|43.5935|-116.275
+Bountiful Utah Temple|40.8829|-111.847
+Papeete Tahiti Temple|-17.5366|-149.556
+Columbus Ohio Temple|39.9941|-83.1132
+Newport Beach California Temple|33.6294|-117.849
+Guatemala City Guatemala Temple|14.583389|-90.485602
+Jordan River Utah Temple|40.5661|-111.932
+Salt Lake Temple|40.770469|-111.891958
+Curitiba Brazil Temple|-25.441337|-49.342148
+Provo Utah Temple|40.2637|-111.64
+Mesa Arizona Temple|33.4129|-111.82
+Oakland California Temple|37.807777777|-122.199166666
+Manti Utah Temple|39.273056|-111.633056
+Hamilton New Zealand Temple|-37.8263|175.225
+St. George Utah Temple|37.100555555|-113.578055555
+São Paulo Brazil Temple|-23.585174|-46.722764
+Laie Hawaii Temple|21.6471|-157.931
+Logan Utah Temple|41.734167|-111.827222
+Copenhagen Denmark Temple|55.69274|12.53394
+Washington D.C. Temple|39.014166666|-77.065555555
+Porto Alegre Brazil Temple|-30.034065|-51.157601
+Los Angeles California Temple|34.0528|-118.434
+Tokyo Japan Temple|35.652801|139.724455
+Stockholm Sweden Temple|59.124675|18.10917778
+The Hague Netherlands Temple|52.055|4.5025
+Helsinki Finland Temple|60.225|24.781666666
+Boston Massachusetts Temple|42.411944444|-71.188055555
+Madrid Spain Temple|40.40009|-3.63158
+Birmingham Alabama Temple|33.674425997|-86.821347
+Nauvoo Illinois Temple|40.5503|-91.3842
+Buenos Aires Argentina Temple|-34.729286|-58.518225
+Recife Brazil Temple|-8.03639|-34.911123
+London England Temple|51.1626|-0.052181
+Kyiv Ukraine Temple|50.404178|30.395324
+Accra Ghana Temple|5.56749|-0.193706
+San Diego California Temple|32.866416666|-117.228694444
+Preston England Temple|53.6725|-2.63127
+Fukuoka Japan Temple|33.572618|130.391704
+Manila Philippines Temple|14.601356|121.069818
+Hong Kong China Temple|22.340399524|114.177319182
+Mexico City Mexico Temple|19.465905|-99.086754
+Ogden Utah Temple|41.2275|-111.971
+Atlanta Georgia Temple|33.9317|-84.3624
+Mount Timpanogos Utah Temple|40.3928|-111.771
+Monticello Utah Temple|37.878|-109.347
+Guayaquil Ecuador Temple|-2.156246|-79.904877
+Rome Italy Temple|41.970507|12.544792
+Santo Domingo Dominican Republic Temple|18.466567|-69.917144
+St. Paul Minnesota Temple|44.9803|-92.9652
+Manaus Brazil Temple|-3.074249|-60.089323
+Aba Nigeria Temple|5.147644|7.356719
+Mérida Mexico Temple|20.965784|-89.631061
+Oquirrh Mountain Utah Temple|40.5511|-111.988
+Panama City Panama Temple|8.991388888|-79.570555555
+Brisbane Australia Temple|-27.4809|153.034
+Fresno California Temple|36.8282|-119.853
+Anchorage Alaska Temple|61.1016|-149.841
+Seattle Washington Temple|47.5841|-122.141
+Columbia River Washington Temple|46.2267|-119.275
+Chicago Illinois Temple|42.086833333|-87.8595
+Denver Colorado Temple|39.5687|-104.966
+Perth Australia Temple|-31.9069|115.87
+Reno Nevada Temple|39.5346|-119.899
+Hermosillo Sonora Mexico Temple|29.102511|-110.946957
+Spokane Washington Temple|47.6202|-117.221
+Manhattan New York Temple|40.7732|-73.9815
+Baton Rouge Louisiana Temple|30.3627|-91.1084
+Suva Fiji Temple|-18.1197|178.439
+Draper Utah Temple|40.4955|-111.841
+Sydney Australia Temple|-33.7756|151.051
+Nuku'alofa Tonga Temple|-21.162561|-175.27232
+Melbourne Australia Temple|-37.8688|145.213
+Nashville Tennessee Temple|35.9488|-86.8603
+Johannesburg South Africa Temple|-26.178051|28.039195
+Twin Falls Idaho Temple|42.5867|-114.442
+Portland Oregon Temple|45.4253|-122.742
+Colonia Juárez Chihuahua Mexico Temple|30.305493|-108.082351
+Bismarck North Dakota Temple|46.8389|-100.814
+Campinas Brazil Temple|-22.896534|-47.001133
+Memphis Tennessee Temple|35.2408|-89.8393
+San José Costa Rica Temple|9.986418|-84.184831
+Houston Texas Temple|29.9997|-95.533
+Kona Hawaii Temple|19.6416|-155.986
+Redlands California Temple|34.049|-117.141
+San Antonio Texas Temple|29.6415|-98.4888
+Adelaide Australia Temple|-34.8925|138.635
+Nairobi Kenya Temple|-1.2942|36.8818
+Helena Montana Temple|46.6339|-112.0181
+Deseret Peak Utah Temple|40.5726|-112.314
+Red Cliffs Utah Temple|37.082222222|-113.519722222
+Taylorsville Utah Temple|40.666944444|-111.954166666
+Pittsburgh Pennsylvania Temple|40.6942|-80.141
+Willamette Valley Oregon Temple|44.089166666|-123.032222222
+Tallahassee Florida Temple|30.5201|-84.2382
+Casper Wyoming Temple|42.8097|-106.363
+Elko Nevada Temple|40.8528|-115.7505
+Lindon Utah Temple|40.3369|-111.6955
+Burley Idaho Temple|42.526666666|-113.764722222
+Ephraim Utah Temple|39.3636|-111.5767
+Cleveland Ohio Temple|41.3999|-81.6371
+Managua Nicaragua Temple|12.0907|-86.2337
+Montpelier Idaho Temple|42.3181|-111.3016
+Torreón Mexico Temple|25.5534|-103.499163888
+Albuquerque New Mexico Temple|35.1677|-106.525
+Barranquilla Colombia Temple|11.01666667|-74.86277778
+Billings Montana Temple|45.8005|-108.639
+Bogotá Colombia Temple|4.707801|-74.056247
+Brigham City Utah Temple|41.5054|-112.017
+Calgary Alberta Temple|51.1404|-114.232
+Caracas Venezuela Temple|10.470849|-66.837293
+Cebu City Philippines Temple|10.329229|123.899272
+Ciudad Juárez Mexico Temple|31.736269|-106.463209
+Cochabamba Bolivia Temple|-17.363679|-66.14773
+Columbia South Carolina Temple|33.9596|-80.894
+Concepción Chile Temple|-36.8513576|-73.0503704
+Córdoba Argentina Temple|-31.35861111|-64.24555556
+Durban South Africa Temple|-29.88333333|31.05
+Edmonton Alberta Temple|53.4896|-113.571
+Oklahoma City Oklahoma Temple|35.5918|-97.7267
+Fort Collins Colorado Temple|40.55916667|-105.07805556
+Fort Lauderdale Florida Temple|26.0725|-80.3561
+Fortaleza Brazil Temple|-3.74777778|-38.46083333
+Oaxaca Mexico Temple|17.041554|-96.713503
+Gila Valley Arizona Temple|32.8633|-109.79
+Gilbert Arizona Temple|33.2914|-111.737
+Guadalajara Mexico Temple|20.66155|-103.42307
+Hartford Connecticut Temple|41.7372|-72.8439
+Indianapolis Indiana Temple|39.9557|-86.1657
+Quetzaltenango Guatemala Temple|14.84472222|-91.53972222
+Las Vegas Nevada Temple|36.1746|-115.02
+Lima Peru Temple|-12.069713|-76.948897
+Lisbon Portugal Temple|38.779|-9.103
+Louisville Kentucky Temple|38.3211|-85.4888
+Lubbock Texas Temple|33.529|-101.941
+Medford Oregon Temple|42.3733|-122.933
+Montreal Quebec Temple|45.5633|-73.4906
+Orlando Florida Temple|28.507361111|-81.509472222
+Palmyra New York Temple|43.0389|-77.2369
+Paris France Temple|48.81789167|2.12317222
+Payson Utah Temple|40.0188|-111.748
+Philadelphia Pennsylvania Temple|39.9589|-75.1681
+Phoenix Arizona Temple|33.6984|-112.172
+Provo City Center Temple|40.2325|-111.659
+Raleigh North Carolina Temple|35.7321|-78.8615
+Regina Saskatchewan Temple|50.421|-104.542
+Rexburg Idaho Temple|43.8107|-111.779
+Sacramento California Temple|38.6351|-121.194
+San Salvador El Salvador Temple|13.683236111|-89.246833333
+Santiago Chile Temple|-33.436174|-70.609521
+Sapporo Japan Temple|43.024641|141.444745
+Snowflake Arizona Temple|34.5023|-110.111
+Tampico Mexico Temple|22.2543|-97.8559
+Tegucigalpa Honduras Temple|14.0526|-87.2376
+Tijuana Mexico Temple|32.489|-116.928
+Toronto Ontario Temple|43.7443|-79.7461
+Trujillo Peru Temple|-8.09833|-79.0338
+Tuxtla Gutiérrez Mexico Temple|16.7642|-93.1592
+Urdaneta Philippines Temple|15.976111111|120.571111111
+Veracruz Mexico Temple|19.1344|-96.1063
+Villahermosa Mexico Temple|17.9813|-92.9374
+Winnipeg Manitoba Temple|49.89944444|-97.13916667
+Winter Quarters Nebraska Temple|41.334083333|-95.966194444
+Halifax Nova Scotia Temple|44.67|-63.489
+Monterrey Mexico Temple|25.589274|-100.260063
+Montevideo Uruguay Temple|-34.888444|-56.074088
+Vancouver British Columbia Temple|49.1507|-122.659
+Meridian Idaho Temple|43.6718|-116.414
+Kansas City Missouri Temple|39.2203|-94.5009
+Star Valley Wyoming Temple|42.71159167|-110.9326
+Bangkok Thailand Temple|13.750182|100.560666
+Cedar City Utah Temple|37.67166667|-113.09638889
+Port-au-Prince Haiti Temple|18.528651|-72.267999
+Rio de Janeiro Brazil Temple|-23.00078|-43.40031
+Tucson Arizona Temple|32.338306|-110.949026
+Harare Zimbabwe Temple|-17.804|31.0825
+Arequipa Peru Temple|-16.3754|-71.5387
+Quito Ecuador Temple|-0.2141|-78.4411
+Belém Brazil Temple|-1.3868|-48.46
+Lima Peru Los Olivos Temple|-12.0200767|-77.0543335
+Saratoga Springs Utah Temple|40.344166666|-111.932777777
+Layton Utah Temple|41.0617964|-111.9387645
+Kinshasa Democratic Republic of the Congo Temple|-4.327527777|15.273722222
+San Juan Puerto Rico Temple|18.3855|-66.0296
+McAllen Texas Temple|26.2676|-98.2113
+Moses Lake Washington Temple|47.1036627|-119.2712899
+Yigo Guam Temple|13.541873|144.889534
+Bentonville Arkansas Temple|36.3851|-94.183
+Orem Utah Temple|40.26994|-111.72201
+Auckland New Zealand Temple|-36.99316|174.89015
+Pocatello Idaho Temple|42.9154725|-112.4069699
+Okinawa Japan Temple|26.3582|127.8016
+Puebla Mexico Temple|19.0846|-98.2359
+Feather River California Temple|39.1464|-121.6399
+Brasília Brazil Temple|-15.748|-47.8809
+Richmond Virginia Temple|37.6728|-77.5351
+Salta Argentina Temple|-24.8372|-65.4699
+San Pedro Sula Honduras Temple|15.5228|-88.0369
+Cobán Guatemala Temple|15.459|-90.3652
+Praia Cape Verde Temple|14.9162811|-23.5095095
+Mendoza Argentina Temple|-34.5970325|-68.7304797
+Salvador Brazil Temple|-12.9822499|-38.4812772
+Abidjan Ivory Coast Temple|5.3203570|-4.0161070
+Syracuse Utah Temple|41.0895938|-112.0638903
+Antofagasta Chile Temple|-23.6463741|-70.3980033
+Farmington New Mexico Temple|36.7291152|-108.2054450
+Grand Junction Colorado Temple|39.0672568|-108.5644800
+Bahía Blanca Argentina Temple|-38.7176522|-62.2654871
+Alabang Philippines Temple|14.4190326|121.0443380
+Davao Philippines Temple|7.0648306|125.6080623
+Bacolod Philippines Temple|10.6693120|122.9464802
+Yorba Linda California Temple|33.8901096|-117.8249705
+Belo Horizonte Brazil Temple|-19.9227318|-43.9450948
+Phnom Penh Cambodia Temple|11.5730391|104.8578070
+Miraflores Guatemala City Guatemala Temple|14.6416142|-90.5132836
+Cody Wyoming Temple|44.5263107|-109.0563920
+San Luis Potosí Mexico Temple|22.5000001|-100.4949145
+Wichita Kansas Temple|37.6922361|-97.3375448
+Modesto California Temple|37.6393419|-120.9968892
