@@ -18,9 +18,11 @@
 # packs/map/build-temples.js) -- no separate binary asset files are shipped.
 import sys
 import os
+import re
 import json
 import hashlib
 import argparse
+import unicodedata
 
 try:
     import pymupdf as fitz
@@ -71,6 +73,15 @@ def read_song_map(path):
     return songs
 
 
+# Matches build-music.js's own slugify, so lyricsId/tuneId slugs are consistent with collection ids.
+def slugify(s):
+    s = unicodedata.normalize('NFD', s)
+    s = ''.join(c for c in s if unicodedata.category(c) != 'Mn')
+    s = s.lower().replace("'", '').replace('’', '').replace('‘', '')
+    s = re.sub(r'[^a-z0-9]+', '-', s).strip('-')
+    return s
+
+
 def render_page(doc, page_num, dpi, jpg_quality):
     page = doc[page_num - 1]
     pix = page.get_pixmap(dpi=dpi)
@@ -108,6 +119,14 @@ def main():
                 page_cache[p] = base64.b64encode(render_page(doc, p, args.dpi, args.quality)).decode('ascii')
             pages_b64.append('data:image/jpeg;base64,' + page_cache[p])
         songs_out.append({
+            # Cross-collection song index identifiers (see tools/music build-song-index.js):
+            # id = this entry's own place in its book; lyricsId/tuneId = the song's identity,
+            # shared with any other entry (in any collection) that turns out to be the same
+            # words or the same tune. tuneId is left blank until song-maps record real tune
+            # names -- none do yet, so matching for now falls back to lyricsId alone.
+            'id': args.collection_id + '#' + s['number'],
+            'lyricsId': 'lyr-' + slugify(s['title']),
+            'tuneId': ('tune-' + slugify(s['tune'])) if s['tune'] else None,
             'number': s['number'],
             'title': s['title'],
             'tune': s['tune'],

@@ -41,6 +41,18 @@ function slugify(s) {
     .replace(/[‘’ʼ']/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 }
 
+// Sheet-music scope policy: only the main LDS church's own hymnody is worth digitizing, and
+// only where it's either in English (readable/usable regardless of date) or old enough
+// (pre-1927, the year the Church standardized on one English hymnal) that no later English
+// reprint already covers the same songs. "Other LDS movement" (RLDS/Community of Christ,
+// fundamentalist groups, etc.) is never in scope, regardless of language or date.
+function sheetEligible(category, language, year) {
+  if (category === 'Other LDS movement') return false;
+  if (language === 'English') return true;
+  const y = parseInt(year, 10);
+  return Number.isFinite(y) && y < 1927;
+}
+
 let seq = 0;
 function parseRows(lines, sheetLabel) {
   return lines.map(line => {
@@ -60,6 +72,8 @@ function parseRows(lines, sheetLabel) {
       // true once music-source/ingest-collection.py has produced this collection's own pack
       // (packs/music/<id>.json); see that script for the ingestion pipeline.
       hasPack: fs.existsSync(path.join(__dirname, String(seq).padStart(3, '0') + '-' + slugify(title).slice(0, 60) + '.json')),
+      // whether this collection is in scope for sheet-music digitization at all (see sheetEligible above)
+      sheetEligible: sheetEligible(category, language, year),
     };
   });
 }
