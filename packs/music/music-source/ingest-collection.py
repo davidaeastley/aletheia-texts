@@ -71,10 +71,10 @@ def read_song_map(path):
     return songs
 
 
-def render_page(doc, page_num, dpi):
+def render_page(doc, page_num, dpi, jpg_quality):
     page = doc[page_num - 1]
     pix = page.get_pixmap(dpi=dpi)
-    return pix.tobytes('jpg')
+    return pix.tobytes('jpg', jpg_quality=jpg_quality)
 
 
 def main():
@@ -82,6 +82,7 @@ def main():
     ap.add_argument('collection_id')
     ap.add_argument('scan_pdf')
     ap.add_argument('--dpi', type=int, default=150)
+    ap.add_argument('--quality', type=int, default=72, help='JPEG quality for rendered pages (pymupdf default is 95, which bloats pack size with little visible gain for scanned sheet music)')
     args = ap.parse_args()
 
     collection = load_collection(args.collection_id)
@@ -104,7 +105,7 @@ def main():
         for p in range(s['startPage'], s['endPage'] + 1):
             if p not in page_cache:
                 import base64
-                page_cache[p] = base64.b64encode(render_page(doc, p, args.dpi)).decode('ascii')
+                page_cache[p] = base64.b64encode(render_page(doc, p, args.dpi, args.quality)).decode('ascii')
             pages_b64.append('data:image/jpeg;base64,' + page_cache[p])
         songs_out.append({
             'number': s['number'],
