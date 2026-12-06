@@ -1,0 +1,93 @@
+1|All Things Bright and Beautiful|—|11|11
+2|As a Little Child|—|12|12
+3|Autumn|—|13|13
+4|Bless the Children|—|13|13
+5|Come Join With Me|—|14|14
+6|Good Night|—|15|15
+7|Our Children|—|16|16
+8|Home|—|17|17
+9|O, Jesus the Giver|—|18|18
+10|In the Chambers of the Mountains|—|18|18
+11|I'm Not too Young for God to See|—|19|19
+12|Jesus, Tender Shepherd|—|20|20
+13|Jesus Bids us Shine|—|21|21
+14|Jesus Blessed the Children|—|22|22
+15|Jesus, Unto Thee I Pray|—|23|23
+16|Jesus Thou Art Sweet and Mild|—|23|23
+17|Let the Little Children Come|—|24|24
+18|My Father, For Another Night|—|25|25
+19|Little Knees Should Lowly Bend|—|26|26
+20|Our Heavenly Father|—|27|27
+21|O, Father, Look Upon Us|—|28|28
+22|Our Loving Savior Dear|—|28|28
+23|O, My Father, Thou That Dwellest|—|29|29
+24|Loving Shepherd|—|30|30
+25|We'll Thank Our God|—|31|31
+26|Shine On|—|32|32
+27|Our Father in Heaven|—|33|33
+28|Who Shall Sing if not the Children?|—|33|33
+29|I Think When I Read That Sweet Story of Old|—|34|34
+30|Loving Mother|—|35|35
+31|My Mother Dear|—|36|37
+32|Cradle Hymn|—|38|38
+33|Jesus Once Was a Little Child|—|39|40
+34|Jolly Old Saint Nicholas|—|41|41
+35|This is Mother, Kind and Tender|—|42|43
+36|Children's Morning Song|—|44|44
+37|Christmas Cradle Song|—|45|46
+38|We Ever Pray for Thee|—|47|47
+39|Color Birds|—|48|49
+40|Who was the Prophet?|—|50|50
+41|Little New Year|—|51|52
+42|Because He Loves Me So|—|53|53
+43|Spring|—|54|55
+44|Summer|—|56|56
+45|Summer Time|—|57|58
+46|America|—|59|59
+47|Winter|—|60|61
+48|Hymn of Praise|—|62|62
+49|Brigham Young|—|63|64
+50|A Stranger Star O'er Bethlehem|—|65|65
+51|Hidden Treasures|—|66|66
+52|Red, White and Blue|—|67|68
+53|Star Spangled Banner, The|—|69|69
+54|Utah, We Love Thee|—|70|71
+55|Yankee Doodle|—|72|72
+56|Battle Hymn of the Republic|—|73|74
+57|Christmas Eve|—|75|75
+58|Hail Columbia|—|76|77
+59|Gather up the Sunbeams|—|78|78
+60|Recitation Song|—|79|80
+61|Primary March Song|—|81|81
+62|Life's True Joy|—|82|83
+63|Hand Exercise Song|—|84|84
+64|Song Dialogue for Boys|—|85|86
+65|One, Two, Three|—|87|87
+66|Welcome, Friends of Song|—|88|89
+67|Baby Bye, Here's a Fly|—|90|90
+68|Busy Bee, The|—|91|92
+69|Evening Train, The|—|93|93
+70|Trip It Lightly|—|94|94
+71|My Father Dear|—|95|96
+72|Hedge Rose, The|—|97|97
+73|Little Songs|—|98|99
+74|Decoration Day|—|100|100
+75|We'll all Stand up Together|—|101|102
+76|In Our Lovely Deseret|—|103|103
+77|Hearts and Homes|—|104|105
+78|Far Away|—|106|106
+79|I Thank Thee, Dear Father|—|107|108
+80|Little Lispers|—|109|109
+81|Let's be Kind to One Another|—|110|111
+82|Little Things|—|112|112
+83|Speak to me Kindly|—|113|114
+84|Lilies and Roses|—|115|115
+85|Suwanee River|—|116|117
+86|Rockabye Baby|—|118|118
+87|There is a Happy Land|—|119|120
+88|Welcome to All|—|121|121
+89|Dare to Do Right|—|122|123
+90|Be in Time|—|124|124
+91|A Prayer|—|125|125
+92|Our Work and Our Wealth|—|126|127
+93|Sweet is the Work Among Children|—|128|128

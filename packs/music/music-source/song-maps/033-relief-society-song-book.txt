@@ -1,0 +1,137 @@
+1|Lord, We Come Before Thee Now|—|6|6
+2|O God Our Help in Ages Past|—|7|7
+3|To Thee, O God|—|8|8
+4|Beneath This Sacred Roof|—|9|9
+5|Scatter Seeds of Kindness|—|10|10
+6|Hear Us Pray|—|11|11
+7|Sowing|—|12|12
+8|Come Listen to a Prophet's Voice|—|13|13
+9|Onward Christian Soldiers|—|14|14
+10|Catch The Sunshine|—|15|15
+11|Though Deep'ning Trials|—|15|15
+12|Lead Kindly Light|—|16|16
+13|Do What is Right|—|17|17
+14|Earth With Her Ten Thousand Flowers|—|18|18
+15|The Lord is My Light|—|19|19
+16|Redeemer of Israel|—|20|20
+17|O, Ye Mountains High|—|21|21
+18|Our God We Raise to Thee|—|22|22
+19|The Happy Day Has Rolled On|—|23|23
+20|Come Thou Glorious Day of Promise|—|24|24
+21|Zion Prospers, All is Well|—|25|25
+22|Come, Come Ye Saints|—|25|25
+23|Zion Stands With Hills|—|26|26
+24|Jerusalem, the Golden|—|27|27
+25|Love At Home|—|28|28
+26|Our Mountain Home So Dear|—|29|29
+27|Come, O Thou King of Kings|—|30|30
+28|Invocation|—|31|31
+29|Did You Think to Pray|—|32|32
+30|Joseph Smith's First Prayer|—|33|33
+31|God Be With You|—|34|34
+32|How Firm a Foundation|—|35|35
+33|Praise to the Man|—|35|35
+34|All Hail the Power|—|36|36
+35|Lord, We Ask Before We Part|—|37|37
+36|Prayer is the Soul's Sincere Desire|—|38|38
+37|Farewell All Earthly Honors|—|39|39
+38|The Spirit of God Like a Fire is Burning|—|40|40
+39|Nearer My God to Thee|—|41|41
+40|For the Strength of the Hills|—|42|42
+41|We Thank Thee, O God, for a Prophet|—|43|43
+42|Rock of Ages|—|44|44
+43|Doxology|—|45|45
+44|O Say What is Truth|—|45|45
+45|Now Let Us Rejoice|—|46|46
+46|Lord Dismiss Us With Thy Blessings|—|47|47
+47|Come Let Us Anew|—|48|48
+48|High on the Mountain Top|—|49|49
+49|Guide Us, O Thou Great Jehovah|—|50|50
+50|The Time is Far Spent|—|51|51
+51|Let Us All Press On|—|52|52
+52|Improve the Shining Moments|—|53|53
+53|Parting Hymn|—|54|54
+54|Shall We Meet Beyond the River|—|55|55
+55|What Was Witnessed in the Heavens|—|56|56
+56|Come Dearest Lord|—|56|56
+57|Abide With Me|—|57|57
+58|Jesus, Savior, Pilot Me|—|58|58
+59|Still, Still With Thee|—|59|59
+60|Nearer, Dear Savior, To Thee|—|60|60
+61|Jesus, Lover of My Soul|—|61|61
+62|The Morning Light|—|62|62
+63|“Come,” Said Jesus|—|63|63
+64|O Worship the King|—|64|64
+65|Hushed was the Evening Hymn|—|65|65
+66|The Rising Sun|—|66|66
+67|An Angel From on High|—|67|67
+69|Where the Voice of Friendship|—|68|68
+70|Who Are These Arrayed in White|—|69|69
+71|God Speed the Right|—|70|70
+72|I Know that My Redeemer Lives|—|71|71
+73|God Bless Our Mountain Home|—|72|72
+74|The Lord is My Shepherd|—|73|73
+75|Nay Speak No Ill|—|74|74
+76|Jesus, My Savior|—|75|75
+77|When First the Glorious Light of Truth|—|76|76
+78|O Happy Home, O Blessed Abode|—|77|77
+79|Now A Calm and Peaceful Sleep|—|78|78
+80|We Thank Thee Heavenly Father|—|79|79
+81|Rest for the Weary Soul|—|79|79
+82|Silent Night|—|80|80
+83|God Moves in a Mysterious Way|—|81|81
+84|Rock of My Refuge|—|82|82
+85|Take Courage Saints|—|83|83
+86|Hail to the Brightness|—|84|84
+87|Sister, Thou Wert Mild and Lovely|—|85|85
+88|To Thee, Our Heavenly Father|—|86|86
+89|Kind Words are Sweet Tones|—|87|87
+90|Hark! Listen to the Trumpeters|—|88|88
+91|O Thou Rock of Our Salvation|—|89|89
+92|Beautiful Words of Love|—|90|90
+93|O What Songs of the Heart|—|90|90
+94|Oh, Say Can You See|—|91|91
+95|Freedom Waves Her Joyous Pinions|—|92|92
+96|Land of the Free|—|93|93
+97|Marsaillaise Hymn|—|94|94
+98|America|—|95|95
+99|Columbia, the Gem of the Ocean|—|96|96
+100|Hail, Columbia|—|97|98
+101|Utah, We Love Thee|—|99|99
+102|Battle Hymn of the Republic|—|100|100
+103|Flag of the Free|—|101|102
+104|Our Mountain Home So Dear (Chorus)|—|103|103
+105|Beyond Today|—|104|104
+106|O Ye Tears|—|105|106
+107|Lullaby|—|107|109
+110|Mother|—|110|111
+111|School Thy Feelings|—|112|112
+112|Christmas Song|—|113|113
+113|Utah, We Love Thee (Chorus or Quartet)|—|114|115
+114|Home|—|116|116
+115|Lasting Joy|—|117|117
+116|Come Saints and Sing|—|118|119
+117|My Mother's Love|—|120|120
+118|Gentle Words|—|121|121
+119|Come Dearest Lord (Chorus)|—|122|123
+120|Oh, That My Soul|—|124|124
+121|Freedom and Love|—|125|125
+122|The Mother's Plea|—|126|127
+123|If It Could Be|—|128|128
+124|O Thou Who Lovest Innocence|—|129|129
+125|When Light Peeps O'er the Hill|—|130|131
+126|The Relief Society|—|132|132
+127|The New Freedom Song|—|133|133
+128|Our Savior King|—|134|135
+129|With Heavenly Inspiration|—|136|136
+130|We Serve to Love|—|137|137
+131|Sweet and Low|—|138|138
+132|The Gospel Message|—|139|140
+133|Lord, Thou Wilt Hear Me|—|141|141
+134|All Our Hearts|—|142|142
+135|Love's Old Sweet Song|—|143|144
+136|We Ever Pray For Thee|—|145|145
+137|Spring|—|146|146
+138|We Love Our Work|—|147|148
+139|Song to the Morning|—|149|149
+140|Glory Forever|—|150|167
