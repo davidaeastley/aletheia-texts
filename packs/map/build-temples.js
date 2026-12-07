@@ -67,7 +67,12 @@ function slugify(name) {
     .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 }
 
-function statusOf(flag) {
+const TODAY = new Date().toISOString().slice(0, 10);
+function statusOf(flag, rededicated) {
+  // Wikipedia's flag is the primary signal, but it can lag behind a renovation that
+  // churchofjesuschristtemples.org has already announced a future rededication date for
+  // (found 2026-12-06: Anchorage Alaska Temple was mid-renovation with no Wikipedia flag yet).
+  if (rededicated && rededicated > TODAY) return 'under-renovation';
   if (!flag) return 'dedicated';
   const f = flag.toLowerCase();
   if (f.includes('renovation') || f.includes('rededication')) return 'under-renovation';
@@ -137,7 +142,7 @@ const temples = DEDICATED.map((line, i) => {
     slug,
     name,
     number: i + 1,
-    status: statusOf(flag),
+    status: statusOf(flag, ex.rededicated),
     lat: c ? c.lat : null,
     lon: c ? c.lon : null,
     address,

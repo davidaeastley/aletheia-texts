@@ -1,22 +1,22 @@
-Abidjan Ivory Coast Temple|84
+Abidjan Ivory Coast Temple|84.8
 Accra Ghana Temple|90
 Alabang Philippines Temple|175
 Antofagasta Chile Temple|116
 Apia Samoa Temple|75
-Asunción Paraguay Temple|71
-Atlanta Georgia Temple|93
-Auckland New Zealand Temple|176
-Bacolod Philippines Temple|118
-Bahía Blanca Argentina Temple|98
-Bakersfield California Temple|123
+Asunción Paraguay Temple|71.3
+Atlanta Georgia Temple|93.3
+Auckland New Zealand Temple|176.8
+Bacolod Philippines Temple|118.4
+Bahía Blanca Argentina Temple|98.3
+Bakersfield California Temple|123.5
 Bangkok Thailand Temple|242
 Barranquilla Colombia Temple|107
-Baton Rouge Louisiana Temple|83
+Baton Rouge Louisiana Temple|83.8
+Belo Horizonte Brazil Temple|62.3
 Belém Brazil Temple|89
-Belo Horizonte Brazil Temple|62
-Bentonville Arkansas Temple|111
+Bentonville Arkansas Temple|111.7
 Bern Switzerland Temple|140
-Birmingham England Temple|124
+Birmingham England Temple|124.6
 Bogotá Colombia Temple|124
 Boise Idaho Temple|112
 Boston Massachusetts Temple|139
@@ -24,54 +24,54 @@ Bountiful Utah Temple|176
 Brigham City Utah Temple|165
 Buenos Aires Argentina Temple|112
 Burley Idaho Temple|172
-Calgary Alberta Temple|114
+Calgary Alberta Temple|114.8
 Cardston Alberta Temple|85
-Casper Wyoming Temple|97
+Casper Wyoming Temple|97.5
 Cebu City Philippines Temple|140
-Cedar City Utah Temple|160
+Cedar City Utah Temple|160.5
 Chicago Illinois Temple|112
 Cleveland Ohio Temple|100
 Cobán Guatemala Temple|80
-Cody Wyoming Temple|100
+Cody Wyoming Temple|100.9
 Columbus Ohio Temple|77
 Concepción Chile Temple|124
-Curitiba Brazil Temple|125
+Curitiba Brazil Temple|125.2
 Dallas Texas Temple|95
-Davao Philippines Temple|122
+Davao Philippines Temple|122.3
 Denver Colorado Temple|90
-Des Moines Iowa Temple|96
-Deseret Peak Utah Temple|182
+Des Moines Iowa Temple|96.7
+Deseret Peak Utah Temple|182.7
 Draper Utah Temple|166
-Durban South Africa Temple|97
-Elko Nevada Temple|108
-Ephraim Utah Temple|156
+Durban South Africa Temple|97.4
+Elko Nevada Temple|108.8
+Ephraim Utah Temple|156.7
 Fairview Texas Temple|120
-Farmington New Mexico Temple|126
+Farmington New Mexico Temple|126.5
 Feather River California Temple|135
 Fort Collins Colorado Temple|112
-Fort Lauderdale Florida Temple|99
+Fort Lauderdale Florida Temple|99.8
 Frankfurt Germany Temple|82
 Gilbert Arizona Temple|195
-Grand Junction Colorado Temple|118
+Grand Junction Colorado Temple|118.7
 Grand Rapids Michigan Temple|95
 Guadalajara Mexico Temple|71
 Guatemala City Guatemala Temple|126
 Halifax Nova Scotia Temple|71
 Hamilton New Zealand Temple|156
-Harare Zimbabwe Temple|103
-Hartford Connecticut Temple|117
+Harare Zimbabwe Temple|103.3
+Hartford Connecticut Temple|117.2
 Heber Valley Utah Temple|210
-Helena Montana Temple|96
+Helena Montana Temple|96.8
 Helsinki Finland Temple|139
 Houston Texas Temple|159
-Huntsville Alabama Temple|122
+Huntsville Alabama Temple|122.6
 Idaho Falls Idaho Temple|156
-Indianapolis Indiana Temple|106
+Indianapolis Indiana Temple|106.3
 Johannesburg South Africa Temple|112
 Jordan River Utah Temple|219
 Kansas City Missouri Temple|150
 Kona Hawaii Temple|73
-Kyiv Ukraine Temple|137
+Kyiv Ukraine Temple|137.8
 Laie Hawaii Temple|50
 Las Vegas Nevada Temple|137
 Layton Utah Temple|215
@@ -86,63 +86,62 @@ Los Angeles California Temple|257
 Manila Philippines Temple|115
 Manti Utah Temple|179
 McAllen Texas Temple|108
-Memphis Tennessee Temple|83
-Mendoza Argentina Temple|110
-Meridian Idaho Temple|120
+Memphis Tennessee Temple|83.8
+Mendoza Argentina Temple|110.2
+Meridian Idaho Temple|120.2
 Mesa Arizona Temple|53
-Mexico City Mexico Temple|166
+Mexico City Mexico Temple|166.5
 Modesto California Temple|115
 Monticello Utah Temple|66
-Montpelier Idaho Temple|151
+Montpelier Idaho Temple|151.6
 Montreal Quebec Temple|70
-Moses Lake Washington Temple|117
+Moses Lake Washington Temple|117.5
 Mount Timpanogos Utah Temple|190
-Nairobi Kenya Temple|107
-Nauvoo Illinois Temple|162
+Nairobi Kenya Temple|107.3
+Nauvoo Illinois Temple|162.4
 Nauvoo Temple|165
 Newport Beach California Temple|90
 Nuku'alofa Tonga Temple|75
 Oakland California Temple|170
-Ogden Utah Temple|188
+Ogden Utah Temple|188.7
 Okinawa Japan Temple|105
-Oklahoma City Oklahoma Temple|83
+Oklahoma City Oklahoma Temple|83.8
 Oquirrh Mountain Utah Temple|183
 Orem Utah Temple|218
-Panama City Panama Temple|121
+Panama City Panama Temple|121.7
 Papeete Tahiti Temple|74
 Payson Utah Temple|208
-Philadelphia Pennsylvania Temple|208
+Philadelphia Pennsylvania Temple|208.2
 Phnom Penh Cambodia Temple|115
 Phoenix Arizona Temple|90
 Pittsburgh Pennsylvania Temple|125
-Pocatello Idaho Temple|194
+Pocatello Idaho Temple|194.5
 Portland Oregon Temple|181
 Praia Cape Verde Temple|80
 Preston England Temple|159
 Provo City Center Temple|150
-Provo Utah Rock Canyon Temple|265
-Puebla Mexico Temple|111
+Provo Utah Rock Canyon Temple|265.5
+Puebla Mexico Temple|111.5
 Quetzaltenango Guatemala Temple|80
 Quito Ecuador Temple|97
-Raleigh North Carolina Temple|83
+Raleigh North Carolina Temple|83.8
 Red Cliffs Utah Temple|230
 Redlands California Temple|130
-Rexburg Idaho Temple|168
-Richmond Virginia Temple|164
-Rio de Janeiro Brazil Temple|155
-Rome Italy Temple|156
+Rexburg Idaho Temple|168.8
+Richmond Virginia Temple|164.8
+Rio de Janeiro Brazil Temple|155.4
+Rome Italy Temple|156.3
 Sacramento California Temple|131
 Salt Lake Temple|222
-Salta Argentina Temple|100
-Salvador Brazil Temple|148
+Salta Argentina Temple|100.3
+Salvador Brazil Temple|148.7
 San Diego California Temple|169
 San José Costa Rica Temple|71
 San Juan Puerto Rico Temple|74
-San Pedro Sula Honduras Temple|98
+San Pedro Sula Honduras Temple|98.3
 Santiago Chile Temple|76
-São Paulo Brazil Temple|101
 Sapporo Japan Temple|127
-Saratoga Springs Utah Temple|199
+Saratoga Springs Utah Temple|199.8
 Seattle Washington Temple|179
 Snowflake Arizona Temple|60
 St. George Utah Temple|175
@@ -151,26 +150,27 @@ St. Paul Minnesota Temple|71
 Star Valley Wyoming Temple|123
 Sunnyvale California Temple|129
 Suva Fiji Temple|72
-Syracuse Utah Temple|219
+Syracuse Utah Temple|219.7
+São Paulo Brazil Temple|101
 Tacoma Washington Temple|186
 Taipei Taiwan Temple|126
 Tallahassee Florida Temple|125
 Tampico Mexico Temple|71
-Taylorsville Utah Temple|216
-Tegucigalpa Honduras Temple|135
+Taylorsville Utah Temple|216.8
+Tegucigalpa Honduras Temple|135.2
 The Gila Valley Arizona Temple|104
 Tijuana Mexico Temple|151
-Tokyo Japan Temple|178
+Tokyo Japan Temple|178.3
 Toronto Ontario Temple|171
 Tucson Arizona Temple|86
-Twin Falls Idaho Temple|152
+Twin Falls Idaho Temple|152.8
 Urdaneta Philippines Temple|136
 Vancouver British Columbia Temple|140
-Vancouver Washington Temple|167
+Vancouver Washington Temple|167.3
 Vernal Utah Temple|98
 Villahermosa Mexico Temple|71
 Washington D.C. Temple|288
-Wichita Kansas Temple|97
+Wichita Kansas Temple|97.5
 Willamette Valley Oregon Temple|119
 Winnipeg Manitoba Temple|105
 Winter Quarters Nebraska Temple|86
