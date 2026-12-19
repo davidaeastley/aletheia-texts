@@ -83,6 +83,12 @@ The app does not keep this as a pack: it stores the entries in its search databa
 
 Wiktionary (Modern) is not a pack: the app asks Wiktionary's web service for each look-up and keeps only the last five.
 
+## Book of Mormon editions
+
+| Pack | Content | Source and licence |
+|---|---|---|
+| 1830 | 1830 first edition, aligned to the modern (2013) verse numbers | Wikisource ([Book of Mormon (1830)](https://en.wikisource.org/wiki/Book_of_Mormon_(1830))), fetched chapter by chapter via the MediaWiki API. The 1830 text is public domain; the transcription is **CC BY-SA 4.0**. The 1830 edition has no verses, only much longer original chapters (e.g. 1 Nephi has 7, not 22), so each chapter's words were aligned word-for-word to today's verses by sequence matching against `tools/db/source/bom-verses.json` (the app's base text) — verified against the well-documented wording changes (2 Nephi 30:6 "white and delightsome", 1 Nephi 11:18 "mother of God", etc.). Chapter-opening "argument" summaries (not scripture, dropped by the modern edition) are discarded rather than attached to a neighboring verse. A handful of verse-boundary mismatches from repetitive phrasing (e.g. "and it came to pass", "by the power of his voice") were found by spot-checking and fixed by hand (see `tools/bom1830/align-1830.py`). Fetched by `tools/bom1830/fetch-1830.py`, aligned by `tools/bom1830/align-1830.py <path to the Aletheia app repo>`; the result's `books` value becomes `packs/bom/1830.json`'s own `books` key (with a `meta` block added). |
+
 ## Texts looked for and not found
 
 - **Codex Vaticanus, Codex Alexandrinus, Codex Ephraemi Rescriptus**: no free, complete transcription could be downloaded (the Alexandrinus copy on archive.org is CC BY-NC-ND, which forbids a derivative; the INTF transcripts have no bulk download and no clear licence). The slots are in the app marked "Coming soon".
