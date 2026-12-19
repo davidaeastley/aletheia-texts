@@ -56,7 +56,9 @@ $others = @(
   @('quiz', 'bible-quiz', 'quiz/bible-quiz.json', 'Bible Quiz', 'Questions and explanations from Bible Hub (biblehub.com/trivia)'),
   @('jod', 'jod', 'jod/jod.json', 'The Journal of Discourses', 'The text is in the public domain; the details of each discourse are CC0 (jod.mrm.org)'),
 
-  @('comm', 'comm-clarke', 'comm/clarke.json', 'Clarke, Commentary and Critical Notes on the Bible', 'Public-domain work; the text is from Wikisource (CC BY-SA 4.0) and this file is shared under CC BY-SA 4.0')
+  @('comm', 'comm-clarke', 'comm/clarke.json', 'Clarke, Commentary and Critical Notes on the Bible', 'Public-domain work; the text is from Wikisource (CC BY-SA 4.0) and this file is shared under CC BY-SA 4.0'),
+
+  @('bom', '1830', 'bom/1830.json', '1830 Book of Mormon', 'Public-domain 1830 first edition; the transcription is from Wikisource (CC BY-SA 4.0) and this file is shared under CC BY-SA 4.0. Verses are aligned to the modern (2013) numbering by comparison with the current text; the 1830 edition had no verses of its own')
 )
 foreach ($o in $others) {
   $f = Get-Item "$out\$($o[2])" -ErrorAction SilentlyContinue; if (-not $f) { continue }
