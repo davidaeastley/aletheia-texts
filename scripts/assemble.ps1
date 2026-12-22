@@ -58,7 +58,9 @@ $others = @(
 
   @('comm', 'comm-clarke', 'comm/clarke.json', 'Clarke, Commentary and Critical Notes on the Bible', 'Public-domain work; the text is from Wikisource (CC BY-SA 4.0) and this file is shared under CC BY-SA 4.0'),
 
-  @('bom', '1830', 'bom/1830.json', '1830 Book of Mormon', 'Public-domain 1830 first edition; the transcription is from Wikisource (CC BY-SA 4.0) and this file is shared under CC BY-SA 4.0. Verses are aligned to the modern (2013) numbering by comparison with the current text; the 1830 edition had no verses of its own')
+  @('bom', '1830', 'bom/1830.json', '1830 Book of Mormon', 'Public-domain 1830 first edition; the transcription is from Wikisource (CC BY-SA 4.0) and this file is shared under CC BY-SA 4.0. Verses are aligned to the modern (2013) numbering by comparison with the current text; the 1830 edition had no verses of its own'),
+
+  @('boc', '1833', 'boc/1833.json', '1833 Book of Commandments', 'Public-domain 1833 first edition; the transcription is from Wikisource (CC BY-SA 4.0) and this file is shared under CC BY-SA 4.0. Chapter 65 is incomplete in the original (the press was destroyed by a mob mid-printing)')
 )
 foreach ($o in $others) {
   $f = Get-Item "$out\$($o[2])" -ErrorAction SilentlyContinue; if (-not $f) { continue }
