@@ -106,8 +106,12 @@ for book_id, book_label, nch in BOM_BOOKS:
     # modern_idx -> list of old_idx assigned (built incrementally)
     old_idx_for_modern = [None] * len(modern_words)  # single old-index anchor per modern word (for equal/replace)
     # also track insert-only spans (old words with no modern counterpart), attached to the
-    # modern word index they follow
-    insert_after = {}  # modern_idx -> list of extra old words (words, not indices, since they have no match)
+    # modern word index they follow. Stored as (j1, j2, words) so a verse can tell whether an
+    # insert's old-word range is already covered by its own equal/replace span (see below) --
+    # a small insert is often bracketed on both sides by matched text, so the words it names are
+    # already present in that contiguous span; appending them again produced duplicated trailing
+    # words (e.g. "that that that") across ~5% of verses until this check was added.
+    insert_after = {}  # modern_idx -> list of (j1, j2, words)
 
     for tag, i1, i2, j1, j2 in opcodes:
         if tag == 'equal':
@@ -124,26 +128,44 @@ for book_id, book_label, nch in BOM_BOOKS:
         elif tag == 'insert':
             if j2 - j1 <= INSERT_KEEP_MAX:   # small: likely a genuine short 1830-only phrase, attach it
                 anchor = i1 - 1
-                insert_after.setdefault(anchor, []).extend(old_words[j1:j2])
+                insert_after.setdefault(anchor, []).append((j1, j2, old_words[j1:j2]))
             else:   # large: a chapter argument or similar front matter with no modern counterpart; drop it
                 dropped_inserts.append((book_id, rch_lookup(i1), j2 - j1))
 
-    # Build per-verse 1830 text: for each verse's modern word range, find min/max matched old
-    # index (via old_idx_for_modern, skipping Nones), slice old_words[min:max+1], then prepend
-    # any insert_after text anchored inside the verse's modern range (rare).
-    book_out = {}
+    # First pass: for each verse's modern word range, find min/max matched old index (via
+    # old_idx_for_modern, skipping Nones). A 'replace' block's proportional word mapping can
+    # assign the SAME old index to the last modern word of one verse and the first modern word
+    # of the next (more modern words than old ones in that stretch, so several modern words
+    # round to one old index) -- left as-is, that shared word would be sliced into BOTH verses'
+    # output, duplicating it at the boundary. Clamp away such overlaps before building any text.
+    bounds = []   # (lo, hi) or (None, None) per verse, in verse_spans order
     for ch, vn, start, end in verse_spans:
         idxs = [old_idx_for_modern[i] for i in range(start, end) if old_idx_for_modern[i] is not None]
-        pieces = []
+        bounds.append([min(idxs), max(idxs)] if idxs else [None, None])
+    for k in range(len(bounds) - 1):
+        lo, hi = bounds[k]
+        nlo, nhi = bounds[k + 1]
+        if hi is not None and nlo is not None and hi >= nlo:
+            bounds[k + 1][0] = hi + 1   # give the shared word(s) to the earlier verse only
+
+    # Second pass: build each verse's text from its (now non-overlapping) old-word slice, then
+    # splice in any insert_after text anchored inside the verse's modern range that ISN'T already
+    # covered by that slice (an insert bracketed by matched text on both sides already shows up
+    # verbatim in old_words[lo:hi+1], so re-adding its words there would duplicate them too).
+    book_out = {}
+    for (ch, vn, start, end), (lo, hi) in zip(verse_spans, bounds):
+        has_bounds = lo is not None and hi is not None and lo <= hi
+        verse_old_words = old_words[lo:hi + 1] if has_bounds else []
+        before, after = [], []
         for i in range(start, end):
-            if i in insert_after:
-                pieces.append(' '.join(insert_after[i]))
-        if idxs:
-            lo, hi = min(idxs), max(idxs)
-            verse_old_words = old_words[lo:hi + 1]
-        else:
-            verse_old_words = []
-        text = ' '.join(verse_old_words + pieces).strip()
+            for j1, j2, ins_words in insert_after.get(i, []):
+                if has_bounds and j1 >= lo and j2 - 1 <= hi:
+                    continue   # already present verbatim in verse_old_words; skip the duplicate
+                elif has_bounds and j2 - 1 < lo:
+                    before.extend(ins_words)
+                else:
+                    after.extend(ins_words)
+        text = ' '.join(before + verse_old_words + after).strip()
         book_out.setdefault(ch, {})[vn] = text
 
     out[book_id] = book_out
@@ -161,7 +183,8 @@ if out.get('moroni', {}).get('10', {}).get('34', '').endswith('THE END.'):
 # matching): fixed by hand after reading the surrounding 1830 text directly.
 if 'it came to pass that they fled eight days\u2019 journey into the wilderness. it came to pass that' in out.get('mosiah', {}).get('23', {}).get('3', ''):
     out['mosiah']['23']['3'] = 'And it came to pass that they fled eight days\u2019 journey into the wilderness.'
-if out.get('helaman', {}).get('12', {}).get('11') == 'valley; yea,':
+h12 = out.get('helaman', {}).get('12', {})
+if 'by the power of his voice, doth the whole earth shake; yea, by the power of his voice, doth the foundations' in h12.get('12', ''):
     out['helaman']['12']['11'] = 'yea, by the power of his voice, doth the whole earth shake;'
     out['helaman']['12']['12'] = 'yea, by the power of his voice, doth the foundations rock, even to the very centre;'
 
