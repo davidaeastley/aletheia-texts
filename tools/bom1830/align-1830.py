@@ -103,8 +103,18 @@ for book_id, book_label, nch in BOM_BOOKS:
     sm = difflib.SequenceMatcher(None, modern_words, old_words, autojunk=False)
     opcodes = sm.get_opcodes()
 
-    # modern_idx -> list of old_idx assigned (built incrementally)
-    old_idx_for_modern = [None] * len(modern_words)  # single old-index anchor per modern word (for equal/replace)
+    # modern_idx -> (bucket_lo, bucket_hi) old-index range anchored to that modern word (for
+    # equal/replace). A 'replace' block's proportional mapping divides its old-word range into
+    # n_i buckets, one per modern word; storing each word's FULL bucket (not just a single point
+    # index) matters whenever n_j > n_i (the 1830 text has one or more extra words here with no
+    # modern counterpart, e.g. an archaic double negative like "loose me not." vs modern's "loose
+    # me.", or "the Ismaelitish women:" vs modern's "Ishmaelitish women."): if only a single point
+    # per word were kept, a bucket spanning more than one old word could straddle a verse boundary
+    # with its START landing in one verse's range and its END nowhere, silently dropping the old
+    # word(s) in between instead of surfacing them as a genuine wording difference. Keeping the
+    # whole bucket means whichever verse a boundary word lands in still claims that word's full
+    # bucket, so adjacent old words are never left unclaimed by either side.
+    old_bucket_for_modern = [None] * len(modern_words)
     # also track insert-only spans (old words with no modern counterpart), attached to the
     # modern word index they follow. Stored as (j1, j2, words) so a verse can tell whether an
     # insert's old-word range is already covered by its own equal/replace span (see below) --
@@ -116,13 +126,16 @@ for book_id, book_label, nch in BOM_BOOKS:
     for tag, i1, i2, j1, j2 in opcodes:
         if tag == 'equal':
             for off in range(i2 - i1):
-                old_idx_for_modern[i1 + off] = j1 + off
+                old_bucket_for_modern[i1 + off] = (j1 + off, j1 + off)
         elif tag == 'replace':
             n_i = i2 - i1
             n_j = j2 - j1
             for off in range(n_i):
-                # proportional mapping into the old range
-                old_idx_for_modern[i1 + off] = j1 + (off * n_j) // max(n_i, 1)
+                b_lo = j1 + (off * n_j) // n_i
+                b_hi = j1 + ((off + 1) * n_j) // n_i - 1
+                if b_hi < b_lo:   # this word's bucket is empty (n_j < n_i); anchor it to a point instead
+                    b_hi = b_lo
+                old_bucket_for_modern[i1 + off] = (b_lo, b_hi)
         elif tag == 'delete':
             pass  # modern words with no old counterpart; leave as None
         elif tag == 'insert':
@@ -132,16 +145,19 @@ for book_id, book_label, nch in BOM_BOOKS:
             else:   # large: a chapter argument or similar front matter with no modern counterpart; drop it
                 dropped_inserts.append((book_id, rch_lookup(i1), j2 - j1))
 
-    # First pass: for each verse's modern word range, find min/max matched old index (via
-    # old_idx_for_modern, skipping Nones). A 'replace' block's proportional word mapping can
-    # assign the SAME old index to the last modern word of one verse and the first modern word
-    # of the next (more modern words than old ones in that stretch, so several modern words
-    # round to one old index) -- left as-is, that shared word would be sliced into BOTH verses'
-    # output, duplicating it at the boundary. Clamp away such overlaps before building any text.
+    # First pass: for each verse's modern word range, find the min/max old index across every
+    # matched word's bucket (via old_bucket_for_modern, skipping Nones). Two adjacent verses can
+    # still end up with overlapping bounds -- e.g. a 'replace' bucket boundary falling exactly at
+    # the verse split, so the last modern word of one verse and the first of the next both reach
+    # into a shared old index -- which would slice that word into BOTH verses' output, duplicating
+    # it. Clamp away such overlaps before building any text.
     bounds = []   # (lo, hi) or (None, None) per verse, in verse_spans order
     for ch, vn, start, end in verse_spans:
-        idxs = [old_idx_for_modern[i] for i in range(start, end) if old_idx_for_modern[i] is not None]
-        bounds.append([min(idxs), max(idxs)] if idxs else [None, None])
+        buckets = [old_bucket_for_modern[i] for i in range(start, end) if old_bucket_for_modern[i] is not None]
+        if buckets:
+            bounds.append([min(b[0] for b in buckets), max(b[1] for b in buckets)])
+        else:
+            bounds.append([None, None])
     for k in range(len(bounds) - 1):
         lo, hi = bounds[k]
         nlo, nhi = bounds[k + 1]
